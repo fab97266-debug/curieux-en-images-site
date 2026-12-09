@@ -6,169 +6,225 @@
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>Le monde de Ti Khano — Curieux en Images</title>
-<meta name="description" content="Curieux en Images, présenté par Ti Khano, 7 ans. Une question d'enfant, une réponse en images en 50 secondes. Pour les 6-8 ans (CP-CE2). Gratuit, sans pub, sans compte." />
+<meta name="description" content="Curieux en Images, présenté par Ti Khano, 7 ans. Une question, une réponse, en 50 secondes. Pour les 6-8 ans (CP-CE2). Gratuit, sans pub, sans compte." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --bg:#FFFBEB; --sky:#E0F2FE; --sky2:#BAE6FD; --sun:#FEF3C7; --sun2:#FDE68A;
-    --card:#FFFFFF; --card-warm:#FFF7ED; --mint:#DCFCE7; --pink:#FFE4E6;
-    --ink:#3B2314; --ink2:#6B4F3A; --line:#FDE68A;
+    --bg:#FFFBEB; --sky:#E0F2FE; --sun:#FEF3C7; --sun2:#FDE68A;
+    --card:#FFFFFF; --card-warm:#FFF7ED; --mint:#DCFCE7;
+    --ink:#3B2314; --ink2:#6B4F3A;
     --red:#E11D2E; --red-d:#BE123C; --red-soft:#FFF1F2;
     --green:#16A34A; --green-d:#15803D; --green-bg:#DCFCE7;
-    --gold:#D97706; --gold-bg:#FEF3C7; --yellow:#FFB703;
-    --blue:#0284C7; --blue-bg:#E0F2FE; --purple:#7C3AED; --purple-bg:#EDE9FE;
+    --gold:#B45309; --gold-bg:#FEF3C7; --yellow:#FFB703; --yellow-bright:#FFD60A;
+    --blue:#0284C7; --blue-dark:#075985; --blue-bg:#E0F2FE; --purple-bg:#EDE9FE;
     --shadow:0 8px 0 rgba(217,119,6,.12), 0 18px 32px rgba(59,35,20,.10);
     --shadow-sm:0 4px 0 rgba(59,35,20,.06), 0 10px 20px rgba(59,35,20,.08);
-    --radius:28px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Nunito",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
-  /* subtle polka dots on the page background - playful but very light */
+  body{margin:0;font-family:"Nunito",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:18px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
   body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(rgba(251,191,36,.14) 2px, transparent 2.5px), radial-gradient(rgba(56,189,248,.10) 2px, transparent 2.5px);background-size:52px 52px, 72px 72px;background-position:0 0, 24px 30px}
   header,main,footer{position:relative;z-index:1}
-  h1,h2,h3,.fred{font-family:"Fredoka",sans-serif;line-height:1.12;margin:0;letter-spacing:.01em}
+  h1,h2,h3,.fred{font-family:"Fredoka",sans-serif;line-height:1.12;margin:0}
   p{margin:0} img{display:block;max-width:100%} a{color:var(--red)}
-  button,[role="button"],summary,select,input:not([type="checkbox"],[type="radio"]){min-height:52px}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  section{padding:64px 0}
-  .section-head{max-width:720px;margin:0 auto 32px;text-align:center}
-  .section-head h2{font-size:clamp(30px,5vw,42px);font-weight:700;margin-bottom:12px}
+  section{padding:56px 0}
+  section[id],article[id]{scroll-margin-top:96px}
+  .section-head{max-width:720px;margin:0 auto 28px;text-align:center}
+  .section-head h2{font-size:clamp(32px,5vw,44px);font-weight:700;margin-bottom:10px}
   .section-head h2 .hl-yellow{background:linear-gradient(transparent 62%, #FDE68A 62%);padding:0 6px;border-radius:4px}
   .section-head h2 .hl-sky{background:linear-gradient(transparent 62%, #BAE6FD 62%);padding:0 6px;border-radius:4px}
   .section-head h2 .hl-green{background:linear-gradient(transparent 62%, #BBF7D0 62%);padding:0 6px;border-radius:4px}
-  .section-head p{color:var(--ink2);font-size:17.5px;font-weight:600}
-  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border:3px solid var(--yellow);font-weight:900;font-size:14px;padding:9px 16px;border-radius:999px;box-shadow:0 3px 0 rgba(217,119,6,.25)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:14px 26px;border-radius:999px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:18px;text-decoration:none;border:3px solid transparent;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease}
+  .section-head p{color:var(--ink2);font-size:18px;font-weight:700}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border:3px solid var(--yellow);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 3px 0 rgba(217,119,6,.25)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:64px;padding:14px 26px;border-radius:999px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:19px;text-decoration:none;border:3px solid transparent;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease;text-align:center}
   .btn:active{transform:translateY(3px)}
-  .btn-primary{background:var(--red);color:#fff;box-shadow:0 5px 0 #9F1239}
-  .btn-primary:hover{background:var(--red-d)}
+  .btn-primary{background:var(--red);color:#fff;box-shadow:0 6px 0 #9F1239}
   .btn-primary:active{box-shadow:0 1px 0 #9F1239}
   .btn-ghost{background:#fff;color:var(--ink);border-color:#FCD34D;box-shadow:0 5px 0 #FDE68A}
   .btn-ghost:active{box-shadow:0 1px 0 #FDE68A}
   .btn-green{background:var(--green);color:#fff;box-shadow:0 5px 0 var(--green-d)}
-  .btn-green:active{box-shadow:0 1px 0 var(--green-d)}
-  /* Nav - always white & sunny, never dark */
+  .btn-listen{background:#fff;color:var(--blue-dark);border:3px solid #7DD3FC;box-shadow:0 4px 0 var(--blue);font-size:17px;min-height:60px;padding:10px 18px}
+  .btn-listen:active{box-shadow:0 1px 0 var(--blue)}
+  /* Header */
   header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:4px solid var(--sun2);box-shadow:0 4px 16px rgba(217,119,6,.10)}
-  .nav{display:flex;align-items:center;gap:14px;min-height:72px}
-  .brand{font-family:"Fredoka",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;white-space:nowrap}
-  .brand span{color:var(--red)} .brand i{font-style:normal;color:var(--blue)}
+  .nav{display:flex;align-items:center;gap:12px;min-height:76px}
+  .brand{font-family:"Fredoka",sans-serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+  .brand span{color:var(--red)}
   .nav nav{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
-  .nav nav a{color:var(--ink);text-decoration:none;font-weight:800;font-size:14.5px;padding:10px 8px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;white-space:nowrap}
+  .nav nav a{color:var(--ink);text-decoration:none;font-weight:800;font-size:15px;padding:12px 10px;border-radius:999px;min-height:52px;display:inline-flex;align-items:center;white-space:nowrap}
   .nav nav a:hover{background:var(--sun)}
-  .nav .btn{min-height:52px;padding:10px 20px;font-size:16px;margin-left:6px;white-space:nowrap;flex:0 0 auto}
-  @media (max-width:760px){ .nav nav{display:none} .nav .btn{margin-left:auto} .brand{font-size:17px;flex:1 1 auto;min-width:0;white-space:normal;line-height:1.15} .nav .btn{flex:0 0 auto} }
-  @media (max-width:480px){ .brand{font-size:14px} .nav{gap:6px} .nav .btn{padding:8px 10px;font-size:13px;min-height:44px} .wrap{padding:0 14px} }
-  /* Hero - sky, sun and grass feeling, 100% light */
-  .hero{padding:36px 0 0;background:linear-gradient(180deg,#7DD3FC 0%, #BAE6FD 28%, #FEF3C7 72%, #FFFBEB 100%);overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:36px;align-items:center;padding-bottom:48px}
+  .nav nav a.parents-link{background:#F1F5F9;color:#475569;font-size:13.5px}
+  .nav .btn{min-height:56px;padding:10px 18px;font-size:16px;margin-left:6px;white-space:nowrap;flex:0 0 auto}
+  @media (max-width:820px){ .nav nav{display:none} .nav .btn{margin-left:auto} .brand{font-size:17px;flex:1;line-height:1.15} }
+  @media (max-width:480px){ .brand{font-size:15px} .nav{gap:6px} .nav .btn{padding:8px 12px;font-size:14px;min-height:48px} .wrap{padding:0 14px} }
+  /* HERO — pensé comme un enfant de 7 ans : 1 visage, 1 promesse courte, 1 ÉNORME bouton */
+  .hero{padding:28px 0 0;background:linear-gradient(180deg,#7DD3FC 0%, #BAE6FD 26%, #FEF3C7 70%, #FFFBEB 100%);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:start;padding-bottom:40px}
   @media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
-  .hero h1{font-size:clamp(44px,8vw,68px);font-weight:700;margin:18px 0 14px;color:#431407;text-shadow:0 3px 0 rgba(255,255,255,.7)}
+  .hero h1{font-size:clamp(46px,8vw,70px);font-weight:700;margin:16px 0 12px;color:#431407;text-shadow:0 3px 0 rgba(255,255,255,.7)}
   .hero h1 em{font-style:normal;color:var(--red);background:#fff;padding:0 12px;border-radius:18px;display:inline-block;transform:rotate(-1.2deg);box-shadow:0 4px 0 rgba(225,29,46,.18);text-shadow:none}
-  .hero .lead{font-size:clamp(18px,2.8vw,21px);color:#57351F;max-width:540px;font-weight:600;background:rgba(255,255,255,.72);padding:16px 18px;border-radius:20px;border:2px solid #fff}
-  .hero .lead strong{color:var(--ink)}
-  .proof{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px}
-  .proof span{background:#fff;border:3px solid #fff;border-radius:999px;padding:10px 16px;font-weight:900;font-size:15px;box-shadow:var(--shadow-sm)}
-  .proof span:nth-child(1){border-color:#FDE68A} .proof span:nth-child(2){border-color:#FECDD3}
-  .proof span:nth-child(3){border-color:#BAE6FD} .proof span:nth-child(4){border-color:#BBF7D0}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
-  .hero-note{margin-top:16px;font-size:15.5px;color:#7C4A1E;font-weight:800}
-  /* Direct access to the 3 pillars - visible in the hero, no scrolling hunt */
-  section[id],article[id]{scroll-margin-top:92px}
-  .pillar-quick{margin:22px 0 20px;background:rgba(255,255,255,.82);border:3px solid #fff;border-radius:24px;padding:16px}
-  .pillar-quick>p{font-weight:900;font-size:14px;color:#92400E;letter-spacing:.05em;text-transform:uppercase;margin-bottom:12px;text-align:center}
-  .pillar-quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .pq{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--ink);background:#fff;border-radius:18px;padding:14px 6px 12px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:16px;line-height:1.15;text-align:center;border:3px solid #E7E5E4}
-  .pq span{font-size:30px;line-height:1}
-  .pq small{font-family:"Nunito",sans-serif;font-weight:800;font-size:12px;color:var(--ink2);line-height:1.2}
-  .pq-anim{border-color:#86EFAC;box-shadow:0 5px 0 var(--green)}
-  .pq-sci{border-color:#7DD3FC;box-shadow:0 5px 0 var(--blue)}
-  .pq-dev{border-color:#FCD34D;box-shadow:0 5px 0 var(--gold)}
-  .pq:active{transform:translateY(3px)}
-  .pq-anim:active{box-shadow:0 1px 0 var(--green)} .pq-sci:active{box-shadow:0 1px 0 var(--blue)} .pq-dev:active{box-shadow:0 1px 0 var(--gold)}
-  @media (max-width:480px){ .pillar-quick{padding:12px 10px} .pillar-quick-grid{gap:7px} .pq{font-size:13.5px;padding:12px 4px 10px;border-radius:15px} .pq span{font-size:26px} .pq small{font-size:10.5px} }
-  .card .go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:16px;text-decoration:none;padding:11px 18px;border-radius:999px;color:#fff;min-height:48px}
-  .card .go.g-green{background:var(--green);box-shadow:0 4px 0 var(--green-d)}
-  .card .go.g-blue{background:var(--blue);box-shadow:0 4px 0 #075985}
-  .card .go.g-gold{background:#F59E0B;box-shadow:0 4px 0 #B45309}
-  .card .go:active{transform:translateY(2px)}
-  .hero-fig{position:relative;aspect-ratio:3/2;border-radius:32px;overflow:hidden;box-shadow:0 10px 0 rgba(217,119,6,.18), 0 24px 40px rgba(59,35,20,.18);border:6px solid #fff;background:#FEF3C7;transform:rotate(1deg)}
+  .hero-promise{font-family:"Fredoka",sans-serif;font-size:clamp(24px,4.5vw,32px);font-weight:700;line-height:1.25;color:#431407;background:#fff;border:3px solid var(--yellow-bright);border-radius:22px;padding:18px 20px;box-shadow:0 6px 0 rgba(217,119,6,.25)}
+  .hero-promise small{display:block;font-family:"Nunito",sans-serif;font-size:17px;font-weight:700;color:var(--ink2);margin-top:6px}
+  .btn-hero{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;min-height:88px;margin-top:18px;background:var(--yellow-bright);color:#431407;border:4px solid #fff;border-radius:26px;font-family:"Fredoka",sans-serif;font-weight:700;font-size:clamp(24px,5vw,30px);text-decoration:none;box-shadow:0 8px 0 #D97706, 0 18px 28px rgba(59,35,20,.18);cursor:pointer}
+  .btn-hero:active{transform:translateY(5px);box-shadow:0 2px 0 #D97706}
+  .btn-hero-play{display:flex;width:100%;align-items:center;justify-content:center;gap:10px;min-height:76px;margin-top:12px;background:var(--red);color:#fff;border:4px solid #fff;border-radius:26px;font-family:"Fredoka",sans-serif;font-weight:700;font-size:24px;text-decoration:none;box-shadow:0 7px 0 #9F1239}
+  .btn-hero-play:active{transform:translateY(4px);box-shadow:0 2px 0 #9F1239}
+  .hero-listen-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .hero-listen-row .btn{flex:1;min-width:150px}
+  /* 3 piliers GÉANTS — visibles sans scroller, ≥110px de haut */
+  .pillar-quick{margin:18px 0 6px;background:rgba(255,255,255,.9);border:3px solid #fff;border-radius:26px;padding:16px}
+  .pillar-quick>p{font-weight:900;font-size:16px;color:#92400E;margin-bottom:12px;text-align:center}
+  .pillar-quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .pq{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-decoration:none;color:var(--ink);background:#fff;border-radius:20px;padding:16px 6px;min-height:118px;font-family:"Fredoka",sans-serif;font-weight:700;font-size:20px;line-height:1.1;text-align:center;border:3px solid #E7E5E4}
+  .pq span{font-size:44px;line-height:1}
+  .pq small{font-family:"Nunito",sans-serif;font-weight:800;font-size:13.5px;color:var(--ink2);line-height:1.25}
+  .pq-anim{border-color:#86EFAC;box-shadow:0 6px 0 var(--green)}
+  .pq-sci{border-color:#7DD3FC;box-shadow:0 6px 0 var(--blue)}
+  .pq-dev{border-color:#FCD34D;box-shadow:0 6px 0 #D97706}
+  .pq:active{transform:translateY(4px)}
+  @media (max-width:480px){ .pillar-quick{padding:12px 10px} .pillar-quick-grid{gap:8px} .pq{font-size:16px;min-height:108px;padding:12px 4px} .pq span{font-size:36px} .pq small{font-size:11.5px} }
+  .proof{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+  .proof span{background:#fff;border:2px solid #FDE68A;border-radius:999px;padding:8px 13px;font-weight:800;font-size:13.5px;color:var(--ink2)}
+  .hero-fig{position:relative;aspect-ratio:3/2;border-radius:32px;overflow:hidden;box-shadow:0 10px 0 rgba(217,119,6,.18), 0 24px 40px rgba(59,35,20,.18);border:6px solid #fff;background:#FEF3C7;transform:rotate(1deg);cursor:pointer;width:100%;padding:0;text-align:left}
   .hero-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
-  .hero-badge{position:absolute;left:14px;bottom:14px;right:14px;background:#fff;border:3px solid var(--yellow);border-radius:20px;padding:12px 16px;font-weight:900;font-size:16px}
-  .hero-badge small{display:block;font-weight:700;color:var(--ink2);font-size:14.5px}
+  .hero-fig.bounce{animation:bounceHero .6s ease}
+  @keyframes bounceHero{0%{transform:rotate(1deg) scale(1)}30%{transform:rotate(1deg) scale(1.03) translateY(-8px)}60%{transform:rotate(1deg) scale(1)}100%{transform:rotate(1deg) scale(1)}}
+  .hero-badge{position:absolute;left:14px;bottom:14px;right:14px;background:#fff;border:3px solid var(--yellow);border-radius:20px;padding:12px 16px;font-weight:900;font-size:17px}
+  .hero-badge small{display:block;font-weight:700;color:var(--ink2);font-size:15px}
+  .speech-bubble{display:none;margin-top:14px;background:#fff;border:3px solid var(--blue);border-radius:20px;padding:16px 18px;font-weight:800;font-size:18px;box-shadow:var(--shadow-sm)}
+  .speech-bubble.show{display:block}
+  .explore-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .explore-btn{min-height:84px;background:#fff;border:3px solid #BAE6FD;border-radius:20px;font-family:"Nunito",sans-serif;font-weight:900;font-size:16px;color:var(--ink);cursor:pointer;padding:10px 6px;line-height:1.25}
+  .explore-btn span{display:block;font-size:30px;margin-bottom:4px}
+  .explore-btn:active{transform:translateY(3px)}
   .wave{display:block;width:100%;height:36px;margin-bottom:-1px}
-  /* Character */
+  /* Mon Baobab — progression de la visite, en mémoire seulement */
+  .baobab-bar{background:#fff;border:3px solid #86EFAC;border-radius:26px;padding:20px 22px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+  @media (max-width:560px){.baobab-bar{grid-template-columns:1fr;text-align:center}}
+  .baobab-tree{font-size:64px;line-height:1;text-align:center}
+  .baobab-leaves{font-size:26px;letter-spacing:4px;min-height:36px}
+  .baobab-bar h3{font-size:24px;margin-bottom:4px}
+  .baobab-bar p{color:var(--ink2);font-weight:700;font-size:16px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .badge{flex:1;min-width:150px;background:#F8FAFC;border:3px dashed #CBD5E1;border-radius:18px;padding:14px;text-align:center;font-weight:900;font-size:15.5px;color:#64748B}
+  .badge.unlocked{background:var(--gold-bg);border:3px solid #F59E0B;color:var(--ink)}
+  .badge span{display:block;font-size:32px;margin-bottom:4px;filter:grayscale(1);opacity:.45}
+  .badge.unlocked span{filter:none;opacity:1}
+  .badge small{display:block;font-weight:700;font-size:13px;margin-top:2px}
+  /* Personnage */
   .hero-card{display:grid;grid-template-columns:.92fr 1.08fr;background:#fff;border:3px solid #FDE68A;border-radius:32px;overflow:hidden;box-shadow:var(--shadow)}
   @media (max-width:760px){.hero-card{grid-template-columns:1fr}}
   .hero-card img{width:100%;height:100%;min-height:300px;object-fit:cover}
-  .hero-card .body{padding:30px}
+  .hero-card .body{padding:28px}
   .hero-card h3{font-size:30px;margin-bottom:8px;color:var(--red)}
-  .hero-card .body>p{color:var(--ink2);margin-bottom:18px;font-weight:600}
+  .hero-card .body>p{color:var(--ink2);margin-bottom:18px;font-weight:700;font-size:17px}
   .traits{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .traits li{display:flex;gap:12px;align-items:flex-start;font-size:16px;background:var(--card-warm);border:2px solid #FFEDD5;border-radius:18px;padding:12px 14px}
-  .dot{flex:0 0 34px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+  .traits li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;background:var(--card-warm);border:2px solid #FFEDD5;border-radius:18px;padding:12px 14px;font-weight:600}
+  .dot{flex:0 0 36px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:18px;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
   .dot.r{background:#FFE4E6}.dot.g{background:var(--green-bg)}.dot.o{background:var(--gold-bg)}.dot.b{background:var(--blue-bg)}
   .companions{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
   @media (max-width:760px){.companions{grid-template-columns:1fr}}
   .comp{background:#fff;border-radius:28px;overflow:hidden;border:3px solid #fff;box-shadow:var(--shadow-sm)}
   .comp:nth-child(1){border-color:#FDE68A;background:#FFFBEB} .comp:nth-child(2){border-color:#BAE6FD;background:#F0F9FF} .comp:nth-child(3){border-color:#BBF7D0;background:#F0FDF4}
   .comp img{width:100%;aspect-ratio:5/3.2;object-fit:cover}
-  .comp div{padding:18px 20px 20px} .comp h3{font-size:20px;margin-bottom:5px} .comp p{color:var(--ink2);font-size:15.5px;font-weight:600}
-  /* Pillars - big colourful toy-like cards */
+  .comp div{padding:18px 20px 20px} .comp h3{font-size:21px;margin-bottom:5px} .comp p{color:var(--ink2);font-size:16px;font-weight:700}
+  /* Piliers cartes */
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media (max-width:860px){.grid3{grid-template-columns:1fr}}
   .card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow-sm);border:3px solid #FFEDD5}
   .card:nth-child(2){border-color:#BAE6FD} .card:nth-child(3){border-color:#FDE68A}
+  .card .imgwrap{position:relative}
   .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .duration-badge{position:absolute;right:12px;bottom:12px;background:#431407;color:#fff;font-family:"Fredoka",sans-serif;font-weight:700;font-size:17px;padding:8px 14px;border-radius:999px;border:3px solid #fff}
+  .new-badge{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-family:"Fredoka",sans-serif;font-weight:700;font-size:16px;padding:8px 14px;border-radius:999px;border:3px solid #fff;transform:rotate(-4deg)}
   .card .body{padding:22px}
-  .tag{display:inline-block;font-size:13px;font-weight:900;padding:7px 12px;border-radius:999px;margin-bottom:12px}
-  .tag.animals{background:var(--green-bg);color:var(--green-d)} .tag.science{background:var(--blue-bg);color:var(--blue)} .tag.guess{background:var(--gold-bg);color:var(--gold)}
-  .card h3{font-size:23px;margin-bottom:7px} .card p{color:var(--ink2);font-size:16px;font-weight:600}
-  .card .ex{margin-top:14px;background:#FFFBEB;border:2px dashed #F59E0B;border-radius:16px;padding:12px 14px;font-size:15px}
+  .tag{display:inline-block;font-size:13.5px;font-weight:900;padding:7px 12px;border-radius:999px;margin-bottom:12px}
+  .tag.animals{background:var(--green-bg);color:var(--green-d)} .tag.science{background:var(--blue-bg);color:var(--blue-dark)} .tag.guess{background:var(--gold-bg);color:var(--gold)}
+  .card h3{font-size:24px;margin-bottom:7px} .card p{color:var(--ink2);font-size:16.5px;font-weight:700}
+  .card .ex{margin-top:14px;background:#FFFBEB;border:2px dashed #F59E0B;border-radius:16px;padding:12px 14px;font-size:16px;font-weight:700}
   .card .ex strong{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
-  /* Steps - each number a different bright colour */
+  .card .go{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:16px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:17px;text-decoration:none;padding:14px 20px;border-radius:999px;color:#fff;min-height:60px;width:100%}
+  .card .go.g-green{background:var(--green);box-shadow:0 4px 0 var(--green-d)}
+  .card .go.g-blue{background:var(--blue);box-shadow:0 4px 0 var(--blue-dark)}
+  .card .go.g-gold{background:#D97706;box-shadow:0 4px 0 #92400E}
+  .card .go:active{transform:translateY(2px)}
+  .who{display:flex;align-items:center;gap:10px;background:#F8FAFC;border-radius:14px;padding:10px 12px;margin-bottom:12px;font-weight:900;font-size:15.5px}
+  .who span{font-size:26px}
+  /* Steps */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media (max-width:860px){.steps{grid-template-columns:1fr}}
   .step{background:#fff;border:3px solid #FFEDD5;border-radius:28px;padding:26px;text-align:center;box-shadow:var(--shadow-sm)}
-  .step .num{width:58px;height:58px;border-radius:50%;color:#fff;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;font-size:28px;margin:0 auto 14px;border:4px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+  .step .num{width:62px;height:62px;border-radius:50%;color:#fff;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;font-size:30px;margin:0 auto 14px;border:4px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.15)}
   .step:nth-child(1) .num{background:var(--red)} .step:nth-child(2) .num{background:var(--blue)} .step:nth-child(3) .num{background:var(--green)}
-  .step h3{font-size:21px;margin-bottom:7px} .step p{color:var(--ink2);font-size:16px;font-weight:600}
+  .step h3{font-size:22px;margin-bottom:7px} .step p{color:var(--ink2);font-size:16.5px;font-weight:700}
   .video-card .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-  .video-card .meta span{font-size:13.5px;font-weight:900;background:var(--sun);border:2px solid #FDE68A;padding:7px 11px;border-radius:999px}
-  .video-card .hook{font-size:17.5px;color:var(--ink);font-weight:900;line-height:1.4}
+  .video-card .meta span{font-size:14px;font-weight:900;background:var(--sun);border:2px solid #FDE68A;padding:7px 11px;border-radius:999px}
+  .video-card .hook{font-size:19px;color:var(--ink);font-weight:900;line-height:1.4}
   /* Timeline */
   .timeline{background:#fff;border:3px solid #BAE6FD;border-radius:28px;padding:26px;box-shadow:var(--shadow)}
   .t-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
-  .t-btn{border:3px solid #E7E5E4;background:#FFFBEB;color:var(--ink);border-radius:999px;padding:11px 17px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:15.5px;cursor:pointer;min-height:52px}
+  .t-btn{border:3px solid #E7E5E4;background:#FFFBEB;color:var(--ink);border-radius:999px;padding:12px 18px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:16px;cursor:pointer;min-height:60px}
   .t-btn[aria-selected="true"]{background:var(--yellow);border-color:#F59E0B;color:#431407;box-shadow:0 4px 0 #D97706}
   .t-panel{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:#F0F9FF;border:2px solid #BAE6FD;border-radius:20px;padding:20px}
   @media (max-width:560px){.t-panel{grid-template-columns:1fr}}
   .t-time{font-family:"Fredoka",sans-serif;font-weight:700;font-size:22px;background:#fff;border:3px solid var(--yellow);border-radius:16px;padding:10px 14px;text-align:center;white-space:nowrap}
-  .t-panel h3{font-size:21px;margin-bottom:5px} .t-panel p{color:var(--ink2);font-weight:600}
-  .t-panel .quote{margin-top:12px;font-weight:900;color:var(--ink);background:#fff;border:2px solid #FDE68A;border-radius:16px;padding:12px 14px;font-size:16.5px}
-  /* Games - the star of the page for kids */
+  .t-panel h3{font-size:22px;margin-bottom:5px} .t-panel p{color:var(--ink2);font-weight:700}
+  .t-panel .quote{margin-top:12px;font-weight:900;color:var(--ink);background:#fff;border:2px solid #FDE68A;border-radius:16px;padding:12px 14px;font-size:17px}
+  .end-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+  @media (max-width:640px){.end-choices{grid-template-columns:1fr}}
+  .end-choices a{min-height:76px;display:flex;align-items:center;justify-content:center;gap:8px;background:#FFFBEB;border:3px solid #FDE68A;border-radius:20px;font-family:"Fredoka",sans-serif;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;padding:14px}
+  /* Jeux */
   #jouer .wrap{background:linear-gradient(180deg,#FEF3C7,#FFFBEB);border:3px solid #FDE68A;border-radius:36px;padding:36px 28px;box-shadow:var(--shadow)}
   @media (max-width:600px){#jouer .wrap{padding:28px 16px}}
   .play-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
   @media (max-width:860px){.play-wrap{grid-template-columns:1fr}}
   .play{background:#fff;border:3px solid #fff;border-radius:28px;padding:26px;box-shadow:var(--shadow-sm)}
   .play:first-child{border-color:#FECDD3} .play:last-child{border-color:#BAE6FD}
-  .play h3{font-size:25px;margin-bottom:7px} .play .sub{color:var(--ink2);margin-bottom:18px;font-size:16px;font-weight:600}
-  .clue{background:#FFFBEB;border:2px solid #FDE68A;border-radius:16px;padding:13px 15px;margin-bottom:10px;font-size:16.5px;font-weight:700}
-  .clue.locked{color:var(--ink2);font-style:italic;background:#F8FAFC;border-color:#E2E8F0}
-  .choices{display:grid;gap:12px;margin-top:16px}
-  .choice{width:100%;text-align:left;background:#FFFBEB;border:3px solid #FDE68A;border-radius:18px;padding:16px 18px;font-family:"Nunito",sans-serif;font-weight:900;font-size:17.5px;color:var(--ink);cursor:pointer;min-height:58px}
+  .play h3{font-size:26px;margin-bottom:7px} .play .sub{color:var(--ink2);margin-bottom:16px;font-size:16.5px;font-weight:700}
+  .play-head{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+  .play-head .btn{flex:1;min-width:140px}
+  .clue{background:#FFFBEB;border:2px solid #FDE68A;border-radius:16px;padding:15px 16px;margin-bottom:10px;font-size:18px;font-weight:800;line-height:1.4}
+  .clue.locked{color:var(--ink2);font-style:italic;background:#F8FAFC;border-color:#E2E8F0;font-weight:700}
+  .choices{display:grid;gap:14px;margin-top:16px}
+  .choice{width:100%;text-align:left;background:#FFFBEB;border:3px solid #FDE68A;border-radius:20px;padding:18px 20px;font-family:"Nunito",sans-serif;font-weight:900;font-size:19px;color:var(--ink);cursor:pointer;min-height:84px;display:flex;align-items:center;gap:10px}
   .choice:hover{border-color:#F59E0B;background:#FEF3C7}
-  .choice.good{border-color:var(--green);background:var(--green-bg)} .choice.bad{border-color:var(--red);background:#FFF1F2}
-  .choice:disabled{opacity:.8;cursor:default}
-  .feedback{margin-top:16px;border-radius:18px;padding:16px 18px;font-weight:900;font-size:17px;display:none}
+  .choice.good{border-color:var(--green);background:var(--green-bg)} .choice.bad{border-color:#F59E0B;background:var(--gold-bg)}
+  .choice:disabled{opacity:.92;cursor:default}
+  .feedback{margin-top:16px;border-radius:18px;padding:18px 20px;font-weight:900;font-size:18px;display:none;line-height:1.45}
   .feedback.show{display:block} .feedback.win{background:var(--green-bg);color:var(--green-d);border:2px solid #86EFAC} .feedback.try{background:var(--gold-bg);color:var(--ink);border:2px solid #FDE68A}
-  .q-progress{font-weight:900;color:var(--blue);font-size:14.5px;margin-bottom:8px;letter-spacing:.03em}
-  .q-text{font-size:20px;font-weight:900;margin-bottom:6px;line-height:1.35}
-  .stars{font-size:30px;letter-spacing:6px;min-height:42px;color:#F59E0B;text-shadow:0 2px 0 #FDE68A}
-  /* Kit + books */
+  .feedback .squirrel{display:inline-block}
+  .feedback.win .squirrel{animation:salto .7s ease}
+  @keyframes salto{0%{transform:rotate(0)}50%{transform:rotate(-18deg) translateY(-8px) scale(1.25)}100%{transform:rotate(0)}}
+  .q-progress{font-weight:900;color:var(--blue-dark);font-size:15px;margin-bottom:8px}
+  .q-text{font-size:21px;font-weight:900;margin-bottom:6px;line-height:1.35}
+  .stars{font-size:34px;letter-spacing:6px;min-height:46px;color:#F59E0B;text-shadow:0 2px 0 #FDE68A}
+  /* Porte parents — fermée par défaut : prix, livres et FAQ ne sont ni visibles ni lisibles tant qu'un adulte ne l'ouvre pas */
+  .parents-gate{background:#fff;color:var(--ink);border:3px dashed #94A3B8;border-radius:28px;padding:28px;text-align:center;box-shadow:var(--shadow-sm)}
+  .parents-gate h2{font-size:clamp(26px,4vw,34px);margin-bottom:8px}
+  .parents-gate p{color:var(--ink2);font-weight:700;max-width:640px;margin:0 auto}
+  .parents-gate .lock{font-size:52px;line-height:1;margin-bottom:10px}
+  .gate-kid-note{margin-top:14px;background:var(--sun);border:2px solid #FDE68A;border-radius:16px;padding:12px 16px;font-weight:900;font-size:16.5px}
+  .gate-challenge{margin:20px auto 0;max-width:520px;background:#F8FAFC;border:2px solid #E2E8F0;border-radius:20px;padding:20px}
+  .gate-challenge label{display:block;font-family:"Fredoka",sans-serif;font-weight:600;font-size:19px;margin-bottom:4px}
+  .gate-challenge .gate-hint{font-size:14.5px;color:#64748B;font-weight:700;margin-bottom:14px}
+  .gate-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .gate-row input{flex:1;min-width:130px;min-height:60px;border:3px solid #CBD5E1;border-radius:16px;padding:10px 16px;font-family:"Nunito",sans-serif;font-weight:900;font-size:20px;color:var(--ink);text-align:center;background:#fff}
+  .gate-row input:focus{outline:3px solid #7DD3FC;outline-offset:2px;border-color:var(--blue)}
+  .gate-feedback{margin-top:12px;font-weight:900;font-size:16px;min-height:24px;display:none}
+  .gate-feedback.show{display:block}
+  .gate-feedback.err{color:#B45309}
+  .gate-feedback.ok{color:var(--green-d)}
+  .parents-zone{background:#F8FAFC;border:3px solid #E2E8F0;border-radius:32px;padding:8px 0 0}
+  .parents-zone[hidden]{display:none}
+  .parents-zone-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;background:#fff;border:2px solid #E2E8F0;border-radius:20px;padding:14px 18px;margin:16px 16px 0}
+  .parents-zone-bar strong{font-family:"Fredoka",sans-serif;font-size:17px}
+  .btn-lock{min-height:52px;padding:9px 18px;border-radius:999px;border:3px solid #CBD5E1;background:#F1F5F9;color:var(--ink);font-family:"Fredoka",sans-serif;font-weight:600;font-size:15.5px;cursor:pointer}
+  .text-size-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center}
+  .text-size-row button{min-height:52px;padding:9px 18px;border-radius:999px;border:3px solid #E2E8F0;background:#fff;font-family:"Fredoka",sans-serif;font-weight:700;font-size:16px;cursor:pointer;color:var(--ink)}
+  /* Kit + livres */
   .kit{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:3px solid #BBF7D0;border-radius:32px;overflow:hidden;box-shadow:var(--shadow)}
   @media (max-width:760px){.kit{grid-template-columns:1fr}}
   .kit img{width:100%;height:100%;min-height:280px;object-fit:cover}
@@ -176,31 +232,84 @@
   .price{font-family:"Fredoka",sans-serif;font-size:38px;font-weight:700;color:var(--green-d)}
   .price small{font-size:15px;font-family:"Nunito",sans-serif;font-weight:800;color:var(--ink2)}
   .kit ul{margin:16px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
-  .kit li{display:flex;gap:10px;font-size:16px;font-weight:700} .kit li::before{content:"✓";font-weight:900;color:#fff;background:var(--green);width:24px;height:24px;flex:0 0 24px;border-radius:50%;display:grid;place-items:center;font-size:14px}
+  .kit li{display:flex;gap:10px;font-size:16.5px;font-weight:700} .kit li::before{content:"✓";font-weight:900;color:#fff;background:var(--green);width:26px;height:26px;flex:0 0 26px;border-radius:50%;display:grid;place-items:center;font-size:14px}
   .soon{display:inline-block;background:#fff;border:2px solid #F59E0B;color:#92400E;font-weight:900;font-size:13.5px;padding:7px 13px;border-radius:999px;margin-bottom:14px}
   .books{display:grid;gap:12px}
   .book{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid #FFEDD5;border-radius:20px;padding:16px 18px}
   .book .n{flex:0 0 48px;width:48px;height:48px;border-radius:16px;background:var(--sun);border:2px solid #FDE68A;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;font-size:21px}
   .book.first{border:3px solid var(--yellow);background:#FFFBEB}
-  .book h3{font-size:19px} .book p{color:var(--ink2);font-size:15px;font-weight:600}
+  .book h3{font-size:19px} .book p{color:var(--ink2);font-size:15.5px;font-weight:700}
   .book .st{margin-left:auto;flex:0 0 auto;font-size:13px;font-weight:900;background:var(--gold-bg);padding:7px 11px;border-radius:999px;white-space:nowrap}
   .book .st.later{background:#F1F5F9;color:var(--ink2)}
-  /* FAQ - calm for parents, still light */
+  @media (max-width:560px){.book{flex-wrap:wrap}.book .st{margin-left:62px}}
+  /* Monde — pour les parents */
+  .world-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media (max-width:760px){.world-grid{grid-template-columns:1fr}}
+  .world-card{background:#fff;border:2px solid #E2E8F0;border-radius:20px;padding:20px}
+  .world-card h3{font-size:19px;margin-bottom:6px}
+  .world-card p{color:var(--ink2);font-size:15.5px;font-weight:600;line-height:1.55}
+  .world-card p strong{color:var(--ink)}
+  .world-card .src{margin-top:10px;font-size:13px;font-weight:800;color:#64748B}
+  /* FAQ */
   .faq{display:grid;gap:12px;max-width:840px;margin:0 auto}
-  details{background:#fff;border:2px solid #FFEDD5;border-radius:20px;padding:4px 20px}
-  summary{cursor:pointer;font-family:"Fredoka",sans-serif;font-weight:600;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details{background:#fff;border:2px solid #E2E8F0;border-radius:20px;padding:4px 20px}
+  summary{cursor:pointer;font-family:"Fredoka",sans-serif;font-weight:600;font-size:18px;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:64px}
   summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";font-size:28px;color:var(--red);flex:0 0 auto;background:var(--red-soft);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;line-height:1}
+  summary::after{content:"+";font-size:28px;color:var(--red);flex:0 0 auto;background:var(--red-soft);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;line-height:1}
   details[open ] summary::after{content:"–"}
   details p{color:var(--ink2);padding:0 0 18px;font-size:16px;font-weight:600}
-  /* Final */
   .final{background:linear-gradient(135deg,#F59E0B,#EF4444);color:#fff;border-radius:32px;padding:40px 28px;text-align:center;box-shadow:0 8px 0 rgba(185,28,28,.25)}
   .final h2{font-size:clamp(28px,5vw,38px);margin-bottom:12px;text-shadow:0 2px 0 rgba(0,0,0,.12)}
-  .final p{opacity:.97;max-width:580px;margin:0 auto 24px;font-weight:700;font-size:17.5px}
-  .final .btn{background:#fff;color:var(--red);box-shadow:0 5px 0 rgba(0,0,0,.18)}
+  .final p{opacity:.97;max-width:580px;margin:0 auto 24px;font-weight:700;font-size:18px}
+  .final .btn{background:#fff;color:var(--red);box-shadow:0 5px 0 rgba(0,0,0,.18);min-height:72px;font-size:20px}
   footer{padding:32px 0 40px;color:var(--ink2);font-size:15px;text-align:center;font-weight:700}
-  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn{transition:none} .hero-fig{transform:none} .hero h1 em{transform:none} }
+  /* ===== Images animées — mouvements doux, déclenchés par le regard ou le doigt ===== */
+  .hero-fig img{animation:heroDrift 16s ease-in-out infinite alternate}
+  @keyframes heroDrift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.13) translate(-1.5%,1.5%)}}
+  .img-anim{overflow:hidden;position:relative}
+  .img-anim img{transition:transform .7s ease}
+  .img-anim.img-inview img{animation:imgPop .9s ease}
+  @keyframes imgPop{0%{transform:scale(1.1)}55%{transform:scale(.985)}100%{transform:scale(1)}}
+  @media (hover:hover){ .img-anim:hover img{transform:scale(1.07) rotate(.6deg)} .hero-card.img-anim:hover img,.kit.img-anim:hover img{transform:scale(1.04)} }
+  .img-anim.img-wiggle img{animation:wiggleImg .65s ease}
+  @keyframes wiggleImg{0%{transform:scale(1) rotate(0)}25%{transform:scale(1.05) rotate(-1.6deg)}55%{transform:scale(1.06) rotate(1.6deg)}100%{transform:scale(1) rotate(0)}}
+  .new-badge{animation:floatSoft 2.6s ease-in-out infinite}
+  @keyframes floatSoft{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-6px)}}
+  .baobab-tree{display:inline-block;transform-origin:50% 90%;animation:sway 5s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+  .stars{animation:twinkle 2.2s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+  .badge.unlocked{animation:imgPop .8s ease}
+  .clue:not(.locked){animation:imgPop .6s ease}
+  /* ===== Avatar Ti Khano — il suit le visiteur, sans jamais cacher le texte ===== */
+  .tk-companion{position:fixed;right:14px;bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 14px);z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:10px;max-width:min(300px,86vw)}
+  .tk-bubble{background:#fff;border:3px solid var(--yellow);border-radius:22px 22px 6px 22px;padding:14px 16px;box-shadow:0 10px 28px rgba(59,35,20,.22);font-weight:800;font-size:16.5px;line-height:1.45;display:none}
+  .tk-bubble.show{display:block;animation:imgPop .45s ease}
+  .tk-bubble p{margin:0}
+  .tk-bubble-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .tk-bubble-actions button{min-height:52px;padding:9px 14px;border-radius:999px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:15px;cursor:pointer;border:3px solid #FDE68A;background:#FFFBEB;color:var(--ink)}
+  .tk-bubble-actions button.tk-speak-btn{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 3px 0 var(--blue-dark)}
+  .tk-row{display:flex;align-items:flex-end;gap:8px}
+  .tk-avatar{position:relative;width:88px;height:88px;flex:0 0 88px;border-radius:50%;border:5px solid #fff;outline:3px solid var(--yellow);box-shadow:0 8px 0 rgba(217,119,6,.35), 0 16px 30px rgba(59,35,20,.28);padding:0;cursor:pointer;background:#FEF3C7;animation:tkBob 3.2s ease-in-out infinite}
+  .tk-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:50%}
+  @keyframes tkBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .tk-avatar.is-jumping{animation:tkJump .75s ease}
+  @keyframes tkJump{0%{transform:translateY(0) scale(1)}35%{transform:translateY(-26px) scale(1.06) rotate(-4deg)}65%{transform:translateY(2px) scale(.97)}100%{transform:translateY(0) scale(1)}}
+  .tk-avatar.is-celebrating{animation:tkCelebrate .95s ease}
+  @keyframes tkCelebrate{0%{transform:translateY(0) rotate(0)}25%{transform:translateY(-30px) rotate(-8deg) scale(1.1)}50%{transform:translateY(0) rotate(7deg) scale(1.05)}75%{transform:translateY(-18px) rotate(-5deg)}100%{transform:translateY(0) rotate(0)}}
+  .tk-avatar.is-waving{animation:tkWave .7s ease}
+  @keyframes tkWave{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}60%{transform:rotate(8deg)}}
+  .tk-name{position:absolute;left:50%;transform:translateX(-50%);bottom:-13px;background:var(--red);color:#fff;font-family:"Fredoka",sans-serif;font-weight:700;font-size:13.5px;padding:4px 12px;border-radius:999px;border:3px solid #fff;white-space:nowrap}
+  .tk-dot{position:absolute;top:2px;right:2px;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;font-size:15px;display:none;place-items:center;border:3px solid #fff;line-height:1}
+  .tk-dot.show{display:grid;animation:twinkle 1.2s ease-in-out infinite}
+  .tk-sparkles{position:absolute;inset:-26px -14px auto -14px;text-align:center;font-size:22px;letter-spacing:6px;opacity:0;pointer-events:none}
+  .tk-avatar.is-celebrating .tk-sparkles{opacity:1;animation:imgPop .95s ease}
+  .tk-hide{min-height:52px;width:52px;border-radius:50%;border:3px solid #E7E5E4;background:#fff;color:var(--ink2);font-size:19px;font-weight:900;cursor:pointer;box-shadow:var(--shadow-sm);align-self:center}
+  .tk-reopen{display:none;align-items:center;gap:8px;min-height:60px;padding:10px 18px;border-radius:999px;border:3px solid var(--yellow);background:#fff;color:var(--ink);font-family:"Fredoka",sans-serif;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 6px 0 rgba(217,119,6,.3)}
+  .tk-companion.mini .tk-bubble,.tk-companion.mini .tk-row{display:none}
+  .tk-companion.mini .tk-reopen{display:inline-flex}
+  @media (max-width:560px){ .tk-avatar{width:74px;height:74px;flex-basis:74px} .tk-companion{right:10px;max-width:min(270px,84vw)} .tk-bubble{font-size:15.5px} }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn,.btn-hero,.btn-hero-play{transition:none} .hero-fig{transform:none} .hero h1 em{transform:none} .hero-fig.bounce,.feedback.win .squirrel,.hero-fig img,.tk-avatar,.tk-avatar.is-jumping,.tk-avatar.is-celebrating,.tk-avatar.is-waving,.new-badge,.baobab-tree,.stars,.img-anim.img-inview img,.img-anim.img-wiggle img,.tk-bubble.show{animation:none} .img-anim img{transition:none} }
 </style>
 </head>
 <body>
@@ -212,81 +321,125 @@
       <a href="#animaux">🦁 Animaux</a>
       <a href="#science">🔬 Science</a>
       <a href="#devinettes">❓ Devinettes</a>
-      <a href="#personnage">Ti Khano</a>
-      <a href="#videos">Vidéos</a>
-      <a href="#jouer">Jouer</a>
-      <a href="#parents">Parents</a>
+      <a href="#videos">🎬 Vidéos</a>
+      <a href="#jouer">🎮 Jouer</a>
+      <a href="#parents" class="parents-link">👨‍👩‍👧 Pour les parents</a>
     </nav>
-    <a class="btn btn-primary" href="#piliers">🧭 Les 3 piliers</a>
+    <a class="btn btn-primary" href="#jouer">🎮 Jouer !</a>
   </div>
 </header>
 
 <main id="top">
 
+  <!-- HERO : vu par un enfant de 7 ans -->
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
         <span class="pill">☀️ Pour les explorateurs de 6 à 8 ans</span>
         <h1>Le monde de <em>Ti Khano</em></h1>
-        <p class="lead"><strong>Une question d'enfant, une réponse en images — en 50 secondes.</strong> Ti Khano, 7 ans, habite au village de Kaloa, au pied du grand baobab. Chaque vidéo, il pose une vraie question… et il trouve la réponse !</p>
-        <div class="proof" aria-label="Ce que le site garantit">
-          <span>🎁 Gratuit</span><span>🚫 Sans pub</span><span>🔓 Sans compte</span><span>🎒 6-8 ans • CP-CE2</span>
+        <div class="hero-promise">
+          Une question. Une réponse.<br/>En 50 secondes ! ⏱️
+          <small>Ti Khano, 7 ans, habite à Kaloa, au pied du grand baobab. Il pose une vraie question… et il trouve la réponse en images !</small>
         </div>
+
+        <a class="btn-hero" href="#videos">▶ REGARDER</a>
+        <a class="btn-hero-play" href="#jouer">🎮 JOUER avec Ti Khano</a>
+
+        <div class="hero-listen-row">
+          <button class="btn btn-listen" type="button" data-speak="Salut ! Moi, c'est Ti Khano. Une question, une réponse, en 50 secondes ! Choisis : Animaux, Science, ou Devinettes.">🔊 Écouter Ti Khano</button>
+          <a class="btn btn-ghost" href="#baobab" style="flex:1">🌳 Mon baobab</a>
+        </div>
+
         <div class="pillar-quick" aria-label="Accès direct aux 3 piliers">
-          <p>👇 Tes 3 piliers — touche et c'est parti !</p>
+          <p>👇 TOUCHE UN PILIER — C'EST PARTI !</p>
           <div class="pillar-quick-grid">
-            <a class="pq pq-anim" href="#animaux"><span aria-hidden="true">🦁</span>Animaux<small>Avec l'écureuil</small></a>
-            <a class="pq pq-sci" href="#science"><span aria-hidden="true">🔬</span>Science<small>Avec Koffi</small></a>
-            <a class="pq pq-dev" href="#devinettes"><span aria-hidden="true">❓</span>Devinettes<small>Le mercredi</small></a>
+            <a class="pq pq-anim" href="#animaux"><span aria-hidden="true">🦁</span>Animaux<small>Avec l'écureuil 🐿️</small></a>
+            <a class="pq pq-sci" href="#science"><span aria-hidden="true">🔬</span>Science<small>Avec Koffi 🔧</small></a>
+            <a class="pq pq-dev" href="#devinettes"><span aria-hidden="true">❓</span>Devinettes<small>Avec Naya 📖</small></a>
           </div>
         </div>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#videos">▶ Voir les 3 vidéos</a>
-          <a class="btn btn-ghost" href="#jouer">🎮 Jouer avec Ti Khano</a>
+
+        <div class="proof" aria-label="Pour les parents">
+          <span>🎁 Gratuit</span><span>🚫 Sans pub</span><span>🔓 Sans compte</span><span>🎒 6-8 ans • CP-CE2</span><span>📵 Sans algorithme</span>
         </div>
-        <p class="hero-note">⭐ 3 nouvelles vidéos par semaine : lundi, mercredi et vendredi.</p>
+        <p style="margin-top:12px;font-size:15.5px;color:#7C4A1E;font-weight:800">⭐ 3 vidéos par semaine : lundi, mercredi, vendredi — à 17h-19h.</p>
       </div>
-      <figure class="hero-fig" style="margin:0">
-        <img src="assets/hero-baobab.jpg" width="1920" height="1280" fetchpriority="high" decoding="async" alt="Ti Khano, assis sur une pierre au village, la main sur le menton, en train de réfléchir sous le grand baobab. Sa marque bleue à 3 branches brille à son poignet gauche." />
-        <figcaption class="hero-badge">🤔 Ti Khano réfléchit…<small>« Et toi, tu te poses quelle question aujourd'hui ? »</small></figcaption>
-      </figure>
+
+      <div>
+        <button class="hero-fig" id="heroTap" type="button" aria-label="Touche Ti Khano pour l'écouter">
+          <img src="assets/hero-baobab.jpg" width="1920" height="1280" fetchpriority="high" decoding="async" alt="Ti Khano, assis sur une pierre au village, la main sur le menton, en train de réfléchir sous le grand baobab. Sa marque bleue à 3 branches brille à son poignet gauche." />
+          <span class="hero-badge">👆 Touche Ti Khano !<small>« Et toi, tu te poses quelle question aujourd'hui ? »</small></span>
+        </button>
+        <div class="speech-bubble" id="speechBubble" role="status" aria-live="polite">👋 Salut ! Moi, c'est Ti Khano ! Touche un pilier, ou joue à la devinette avec moi !</div>
+        <div class="explore-row" aria-label="Explore le village">
+          <button class="explore-btn" type="button" data-explore="naya"><span>📖</span>Naya raconte</button>
+          <button class="explore-btn" type="button" data-explore="koffi"><span>🔧</span>Koffi montre</button>
+          <button class="explore-btn" type="button" data-explore="ecureuil"><span>🐿️</span>L'écureuil devine</button>
+        </div>
+        <div class="speech-bubble" id="exploreBubble" role="status" aria-live="polite"></div>
+      </div>
     </div>
     <svg class="wave" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0,18 C240,36 480,0 720,18 C960,36 1200,0 1440,18 L1440,36 L0,36 Z" fill="#FFFBEB"/></svg>
   </div>
 
-  <section id="piliers" style="padding-top:8px">
+  <!-- MON BAOBAB : progression douce, jamais punitive, sans compte -->
+  <section id="baobab" style="padding-top:24px;padding-bottom:0">
+    <div class="wrap">
+      <div class="baobab-bar">
+        <div class="baobab-tree" aria-hidden="true">🌳</div>
+        <div>
+          <h3>Mon baobab — tes étoiles de cette visite ⭐</h3>
+          <div class="baobab-leaves" id="baobabLeaves" aria-hidden="true">🌱 · · · · ·</div>
+          <p id="baobabText">Joue à la devinette et au quiz : chaque victoire fait pousser une feuille. On ne perd jamais une étoile gagnée. <strong id="baobabCount">0 question devinée</strong> pour l'instant.</p>
+          <div class="badges">
+            <div class="badge" id="badgeDevinette"><span>🔍</span>Fin devin<small>Trouve le guépard</small></div>
+            <div class="badge" id="badgeLune"><span>🌙</span>Explorateur de la Lune<small>Finis le quiz de la Lune</small></div>
+            <div class="badge" id="badgeSuper"><span>⭐</span>Super explorateur<small>Gagne les 2 autres badges</small></div>
+          </div>
+          <p style="margin-top:12px;font-size:13.5px">Les étoiles vivent seulement pendant que tu joues sur cette page — aucun compte, aucune donnée envoyée. Quand tu fermes la page, tu recommences un nouveau baobab.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILIERS -->
+  <section id="piliers">
     <div class="wrap">
       <div class="section-head">
         <h2>Tes 3 piliers, <span class="hl-sky">en accès direct !</span></h2>
-        <p>Choisis ton pilier et pars explorer ! « Pourquoi la Lune change de forme ? » « Qui dort debout ? » Chaque question devient une vidéo courte et un petit jeu.</p>
+        <p>3 choix, pas 10. Tu choisis un personnage, pas une matière — et tu pars explorer tout de suite.</p>
+        <div style="margin-top:14px"><button class="btn btn-listen" type="button" data-speak="Tes trois piliers. Un : Animaux incroyables, avec l'écureuil. Deux : Science en images, avec Koffi. Trois : Devinettes visuelles, avec Naya. Touche celui que tu veux !">🔊 Écouter les 3 piliers</button></div>
       </div>
       <div class="grid3">
         <article class="card" id="animaux">
-          <img loading="lazy" decoding="async" src="assets/papillon.jpg" alt="Ti Khano accroupi, émerveillé devant un papillon bleu lumineux dans le jardin fleuri du village de Kaloa." />
+          <div class="imgwrap"><img loading="lazy" decoding="async" src="assets/papillon.jpg" alt="Ti Khano accroupi, émerveillé devant un papillon bleu lumineux dans le jardin fleuri du village de Kaloa." /></div>
           <div class="body">
-            <span class="tag animals">Pilier 1 • Avec l'écureuil</span>
+            <div class="who"><span>🐿️</span> Avec Ti Khano + l'écureuil</div>
+            <span class="tag animals">Pilier 1</span>
             <h3>🦁 Animaux incroyables</h3>
-            <p>Un animal, un secret. Ti Khano observe, l'écureuil trouve les indices, et tu retiens un fait étonnant — un seul par vidéo.</p>
-            <div class="ex"><strong>Exemple</strong>« Le guépard : devinez qui je suis, vous avez 3 indices ! »</div>
-            <a class="go g-green" href="#videos">▶ Voir les animaux en vidéo</a>
+            <p>Un animal, un secret. Un seul fait étonnant par vidéo — facile à retenir, facile à raconter.</p>
+            <div class="ex"><strong>Exemple</strong>« Le guépard : 3 indices pour deviner qui je suis ! »</div>
+            <a class="go g-green" href="#videos">▶ Voir la vidéo animaux</a>
           </div>
         </article>
         <article class="card" id="science">
-          <img loading="lazy" decoding="async" src="assets/livre-magique.jpg" alt="Le soir à Kaloa : grand-mère Naya lève les yeux vers un croissant de Lune et une lanterne accrochée au grand baobab, dans un ciel plein d'étoiles." />
+          <div class="imgwrap"><img loading="lazy" decoding="async" src="assets/livre-magique.jpg" alt="Le soir à Kaloa : grand-mère Naya lève les yeux vers un croissant de Lune et une lanterne accrochée au grand baobab, dans un ciel plein d'étoiles." /></div>
           <div class="body">
-            <span class="tag science">Pilier 2 • Avec Koffi</span>
+            <div class="who"><span>🔧</span> Avec Koffi qui montre</div>
+            <span class="tag science">Pilier 2</span>
             <h3>🔬 Science en images</h3>
-            <p>Une question de science, une réponse en 3 étapes, et une preuve à refaire à la maison avec un adulte : une boule, une lampe, et ça suffit.</p>
+            <p>Une question, 3 étapes, une preuve à refaire à la maison avec un adulte : une boule, une lampe, et ça suffit.</p>
             <div class="ex"><strong>Exemple</strong>« Pourquoi la Lune change-t-elle de forme ? »</div>
             <a class="go g-blue" href="#videos">▶ Voir la vidéo de la Lune</a>
           </div>
         </article>
         <article class="card" id="devinettes">
-          <img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/expressions.jpg" alt="Gros plan de Ti Khano, la main sur le menton, l'air pensif et déterminé — le visage qu'il fait quand il cherche la réponse à une devinette." />
+          <div class="imgwrap"><img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/expressions.jpg" alt="Gros plan de Ti Khano, la main sur le menton, l'air pensif — le visage qu'il fait quand il cherche la réponse à une devinette." /></div>
           <div class="body">
+            <div class="who"><span>📖</span> Avec Naya qui questionne</div>
             <span class="tag guess">Pilier 3 • Le mercredi</span>
             <h3>❓ Devinettes visuelles</h3>
-            <p>3 indices, une réponse. Tu cherches avec Ti Khano — et souvent, tu trouves avant lui. C'est le rendez-vous du mercredi !</p>
+            <p>3 indices, un par un. Tu cherches avec Ti Khano — et souvent, tu trouves avant lui !</p>
             <div class="ex"><strong>Exemple</strong>« J'ai des taches, je cours très vite… qui suis-je ? »</div>
             <a class="go g-gold" href="#jouer">🎮 Jouer à la devinette</a>
           </div>
@@ -295,30 +448,31 @@
     </div>
   </section>
 
-
-  <section id="personnage">
+  <!-- PERSONNAGE -->
+  <section id="personnage" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
         <h2>Rencontre <span class="hl-yellow">Ti Khano</span> !</h2>
-        <p>Les enfants s'attachent à un héros, et ils le réclament par son prénom. Voici le tien — toujours le même, d'une vidéo à l'autre.</p>
+        <p>Les enfants s'attachent à un héros et le réclament par son prénom. Voici le tien — toujours le même, d'une vidéo à l'autre.</p>
       </div>
       <article class="hero-card">
         <img loading="lazy" decoding="async" src="assets/famille-amulette.jpg" alt="Ti Khano souriant, levant son pendentif doré, entouré de grand-mère Naya, de grand-père Koffi et de son petit écureuil, devant les fleurs du village." />
         <div class="body">
           <h3>Ti Khano, 7 ans 👋</h3>
-          <p>Curieux, courageux et très observateur. Quand quelque chose l'étonne — la Lune qui change de forme, un animal qui dort debout — il ne lâche pas la question avant d'avoir compris.</p>
+          <p>Curieux, courageux et très observateur. Quand quelque chose l'étonne, il ne lâche pas la question avant d'avoir compris.</p>
           <ul class="traits">
             <li><span class="dot r">🧶</span><span><strong>On le reconnaît en 1 seconde :</strong> locs noires aux épaules avec <strong>2 perles dorées</strong>, tunique rouge à liserés verts, pantalon noir, sandales noires.</span></li>
             <li><span class="dot g">🎒</span><span><strong>Sa sacoche verte</strong> à rabat rouge ne le quitte jamais : c'est là qu'il range ses trésors d'explorateur.</span></li>
-            <li><span class="dot o">✦</span><span><strong>Son pendentif doré</strong> et la <strong>marque magique bleue à 3 branches</strong> : courage, sagesse, bonté. C'est le cœur du Livre 1.</span></li>
+            <li><span class="dot o">✦</span><span><strong>Son pendentif doré</strong> et la <strong>marque magique bleue à 3 branches</strong> : courage, sagesse, bonté. C'est le secret que grand-mère Naya lui a confié.</span></li>
             <li><span class="dot b">🌳</span><span><strong>Son terrain de jeu :</strong> le village de Kaloa et le grand baobab, là où toutes les questions commencent.</span></li>
           </ul>
+          <div style="margin-top:16px"><button class="btn btn-listen" type="button" data-speak="Ti Khano a 7 ans. On le reconnaît à ses locs avec deux perles dorées, sa tunique rouge, sa sacoche verte, et sa marque magique bleue à trois branches : courage, sagesse, bonté.">🔊 Écouter sa fiche</button></div>
         </div>
       </article>
       <div class="companions">
         <article class="comp">
           <img loading="lazy" decoding="async" style="object-position:center 22%" src="assets/naya-livre.jpg" alt="Grand-mère Naya, souriante en tenue colorée, regardant le pendentif doré que Ti Khano lève à côté d'elle, le petit écureuil à ses pieds, sous le baobab." />
-          <div><h3>📖 Grand-mère Naya</h3><p>La conteuse du village — c'est elle qui connaît le secret du pendentif.</p></div>
+          <div><h3>📖 Grand-mère Naya</h3><p>La conteuse du village — c'est elle qui connaît le secret du pendentif et qui pose les devinettes.</p></div>
         </article>
         <article class="comp">
           <img loading="lazy" decoding="async" style="object-position:center 20%" src="assets/koffi-avion.jpg" alt="Grand-père Koffi, barbe grise, assis sous le grand baobab au crépuscule, levant les yeux vers les premières étoiles, Ti Khano à côté de lui." />
@@ -326,131 +480,192 @@
         </article>
         <article class="comp">
           <img loading="lazy" decoding="async" src="assets/ecureuil.jpg" alt="Le petit écureuil de Ti Khano, assis dans l'herbe fleurie du jardin de Kaloa, levant la tête vers un papillon bleu lumineux." />
-          <div><h3>🐿️ Le petit écureuil</h3><p>Toujours là, toujours plus rapide pour trouver les indices — surtout dans les devinettes !</p></div>
+          <div><h3>🐿️ Le petit écureuil</h3><p>Toujours là, toujours plus rapide pour trouver les indices — c'est lui qui te félicite quand tu gagnes !</p></div>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- COMMENT ÇA MARCHE -->
   <section style="padding-top:0">
     <div class="wrap">
-      <div class="section-head"><h2>Comment ça marche ? <span class="hl-green">Facile : 1, 2, 3 !</span></h2></div>
+      <div class="section-head"><h2>Comment ça marche ? <span class="hl-green">1, 2, 3 !</span></h2></div>
       <div class="steps">
-        <div class="step"><div class="num">1</div><h3>▶️ Regarder — 50 secondes</h3><p>Une vidéo courte, une seule question, de gros sous-titres pour suivre même sans le son — et apprendre à lire en même temps.</p></div>
-        <div class="step"><div class="num">2</div><h3>🎮 Jouer — 2 minutes</h3><p>Le quiz ou la devinette de la vidéo, juste en dessous. Un « Bravo ! » immédiat, sans classement, sans compte.</p></div>
-        <div class="step"><div class="num">3</div><h3>✏️ Continuer hors écran</h3><p>Le coloriage à imprimer du Kit Explorateur, et une question à en reparler ensemble, à table ou avant de dormir.</p></div>
+        <div class="step"><div class="num">1</div><h3>▶️ Regarder</h3><p><strong>50 secondes.</strong> Une seule question. De gros sous-titres pour suivre même sans le son.</p></div>
+        <div class="step"><div class="num">2</div><h3>🎮 Jouer</h3><p><strong>2 minutes.</strong> Le quiz ou la devinette, juste en dessous. Tu te trompes ? Presque ! Tu réessaies.</p></div>
+        <div class="step"><div class="num">3</div><h3>✏️ Continuer</h3><p><strong>Hors écran.</strong> Un coloriage à imprimer, et une question à raconter à table ou avant de dormir.</p></div>
       </div>
     </div>
   </section>
 
+  <!-- VIDÉOS -->
   <section id="videos" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
         <h2>Les 3 premières <span class="hl-yellow">vidéos</span> 🎬</h2>
-        <p>Publiées à 17h-19h. Chacune suit la même structure en 5 temps — la répétition rassure les 6-8 ans, et la fin boucle sur le début pour donner envie de revoir.</p>
+        <p>La question arrive en 3 secondes — pas de générique, pas d'attente. La fin te laisse choisir : revoir, deviner, ou une autre question. Jamais de vidéo suivante automatique.</p>
       </div>
       <div class="grid3">
         <article class="card video-card">
-          <img loading="lazy" decoding="async" src="assets/ciel-vision.jpg" alt="Le soir sous le baobab : Ti Khano, entre grand-père Koffi et grand-mère Naya, lève les yeux vers un croissant de Lune, le petit écureuil assis à côté d'eux." />
+          <div class="imgwrap">
+            <img loading="lazy" decoding="async" src="assets/ciel-vision.jpg" alt="Le soir sous le baobab : Ti Khano, entre grand-père Koffi et grand-mère Naya, lève les yeux vers un croissant de Lune, le petit écureuil assis à côté d'eux." />
+            <span class="new-badge">✨ Nouveau !</span><span class="duration-badge">⏱️ 50 s</span>
+          </div>
           <div class="body">
             <span class="tag science">Science en images</span>
             <p class="hook">« La Lune change de forme… mais elle ne change jamais vraiment ! »</p>
-            <p style="margin-top:6px">Ti Khano comprend pourquoi on voit la Lune grandir et rétrécir : c'est notre point de vue qui change.</p>
-            <div class="meta"><span>📅 Lun. 14 déc.</span><span>⏱ 40-50 s</span><span>🎬 Short</span></div>
+            <p style="margin-top:6px">C'est notre point de vue qui change : le Soleil éclaire un côté de la Lune, on ne voit que la partie éclairée.</p>
+            <div class="meta"><span>📅 Lun. 14 déc.</span><span>🎬 Short</span></div>
+            <a class="go g-blue" href="#jouer">🎮 Après la vidéo : le quiz de la Lune</a>
           </div>
         </article>
         <article class="card video-card">
-          <img loading="lazy" decoding="async" src="assets/papillon.jpg" alt="Ti Khano accroupi dans le jardin, la main tendue vers un papillon bleu lumineux, prêt pour la devinette du mercredi." />
+          <div class="imgwrap">
+            <img loading="lazy" decoding="async" src="assets/papillon.jpg" alt="Ti Khano accroupi dans le jardin, la main tendue vers un papillon bleu lumineux, prêt pour la devinette du mercredi." />
+            <span class="duration-badge">⏱️ 50 s</span>
+          </div>
           <div class="body">
             <span class="tag guess">Devinette du mercredi</span>
             <p class="hook">« Devine qui je suis — tu as 3 indices ! »</p>
-            <p style="margin-top:6px">Des taches, une course éclair, un rugissement impossible… L'écureuil a déjà trouvé. Et toi ? Joue juste en dessous !</p>
-            <div class="meta"><span>📅 Mer. 16 déc.</span><span>⏱ 40-50 s</span><span>🎬 Short</span></div>
+            <p style="margin-top:6px">Des taches, une course éclair, un rugissement impossible… L'écureuil a déjà trouvé. Et toi ?</p>
+            <div class="meta"><span>📅 Mer. 16 déc.</span><span>🎬 Short</span></div>
+            <a class="go g-gold" href="#jouer">🎮 Après la vidéo : la devinette</a>
           </div>
         </article>
         <article class="card video-card">
-          <img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/koffi-avion.jpg" alt="Grand-père Koffi sous le grand baobab, au crépuscule, en train de raconter à Ti Khano les animaux qui dorment bizarrement." />
+          <div class="imgwrap">
+            <img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/koffi-avion.jpg" alt="Grand-père Koffi sous le grand baobab, au crépuscule, en train de raconter à Ti Khano les animaux qui dorment bizarrement." />
+            <span class="duration-badge">⏱️ 50 s</span>
+          </div>
           <div class="body">
             <span class="tag animals">Animaux incroyables</span>
             <p class="hook">« Qui dort debout ? Qui dort la tête en bas ? »</p>
-            <p style="margin-top:6px">Avec Koffi, Ti Khano découvre trois dormeurs incroyables : le cheval debout, la chauve-souris tête en bas, le dauphin un œil ouvert.</p>
-            <div class="meta"><span>📅 Ven. 18 déc.</span><span>⏱ 40-50 s</span><span>🎬 Short</span></div>
+            <p style="margin-top:6px">Le cheval debout, la chauve-souris tête en bas, le dauphin un œil ouvert — avec Koffi.</p>
+            <div class="meta"><span>📅 Ven. 18 déc.</span><span>🎬 Short</span></div>
+            <a class="go g-green" href="#animaux">🦁 Retour au pilier Animaux</a>
           </div>
         </article>
       </div>
       <div style="height:24px"></div>
       <div class="timeline" aria-label="La structure d'une vidéo en 5 temps">
         <h3 class="fred" style="font-size:24px;margin-bottom:6px">🎬 Dans chaque vidéo : les 5 temps</h3>
-        <p style="color:var(--ink2);margin-bottom:16px;font-weight:600">Exemple avec la vidéo de la Lune. Touche un temps pour voir ce que Ti Khano y fait.</p>
+        <p style="color:var(--ink2);margin-bottom:16px;font-weight:700">Exemple avec la Lune. Touche un temps pour voir ce que Ti Khano y fait.</p>
         <div class="t-buttons" role="tablist" aria-label="Temps de la vidéo">
-          <button class="t-btn" role="tab" aria-selected="true" data-t="0">0-3 s • Le hook</button>
+          <button class="t-btn" role="tab" aria-selected="true" data-t="0">0-3 s • La question</button>
           <button class="t-btn" role="tab" aria-selected="false" data-t="1">3-6 s • La promesse</button>
-          <button class="t-btn" role="tab" aria-selected="false" data-t="2">6-35 s • Une seule leçon</button>
+          <button class="t-btn" role="tab" aria-selected="false" data-t="2">6-35 s • 1 seule leçon</button>
           <button class="t-btn" role="tab" aria-selected="false" data-t="3">35-45 s • La preuve</button>
-          <button class="t-btn" role="tab" aria-selected="false" data-t="4">45-50 s • La boucle</button>
+          <button class="t-btn" role="tab" aria-selected="false" data-t="4">45-50 s • À toi de choisir</button>
         </div>
         <div class="t-panel">
           <div class="t-time" id="tTime">0-3 s</div>
           <div>
-            <h3 id="tTitle">Le hook : la question, tout de suite</h3>
-            <p id="tDesc">Pas de générique, pas de « salut tout le monde ». La question est dite à voix haute et écrite en gros à l'écran, avec l'image de la réponse. C'est là que l'enfant décide de rester.</p>
+            <h3 id="tTitle">La question, tout de suite</h3>
+            <p id="tDesc">Pas de générique, pas de « salut tout le monde ». La question est dite à voix haute et écrite en gros à l'écran. C'est là que l'enfant décide de rester.</p>
             <div class="quote" id="tQuote">« La Lune change de forme… mais elle ne change jamais vraiment ! »</div>
           </div>
+        </div>
+        <div class="end-choices" aria-label="À la fin de la vidéo, tu choisis">
+          <a href="#videos">🔁 Revoir</a>
+          <a href="#jouer">❓ Deviner (quiz)</a>
+          <a href="#piliers">▶ Une autre question</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- JOUER -->
   <section id="jouer" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
         <h2>À toi de <span class="hl-yellow">jouer</span> ! 🎮</h2>
-        <p>Sur YouTube, les vidéos pour enfants n'ont ni commentaires ni écrans de fin : c'est ici que tu joues. Sans compte, sans classement, juste pour le plaisir de trouver.</p>
+        <p>3 réponses maximum, en gros boutons. Tu te trompes ? Ce n'est jamais « Faux ! » — c'est « Presque ! Essaie encore ». Et l'écureuil te félicite quand tu trouves.</p>
       </div>
       <div class="play-wrap">
         <div class="play" aria-labelledby="devTitle">
           <h3 id="devTitle">🐆 La devinette du mercredi</h3>
-          <p class="sub">Le guépard de la vidéo du 16 décembre. Révèle les indices un par un, comme Ti Khano — l'écureuil, lui, a trouvé dès le 2<sup>e</sup>.</p>
+          <p class="sub">Le guépard de la vidéo du 16 décembre. <strong>3 indices, un par un</strong> — comme Ti Khano. L'écureuil, lui, a trouvé dès le 2<sup>e</sup>.</p>
+          <div class="play-head">
+            <button class="btn btn-listen" type="button" id="listenClues">🔊 Écouter l'indice</button>
+          </div>
           <div id="clues">
             <div class="clue" data-clue="0"><strong>Indice 1 —</strong> J'ai un pelage doré couvert de taches noires.</div>
             <div class="clue locked" data-clue="1">Indice 2 — à révéler…</div>
             <div class="clue locked" data-clue="2">Indice 3 — à révéler…</div>
           </div>
-          <button class="btn btn-ghost" id="nextClue" type="button" style="min-height:56px">👀 Révéler l'indice suivant</button>
+          <button class="btn btn-ghost" id="nextClue" type="button" style="width:100%;margin-top:12px">👀 Révéler l'indice suivant</button>
           <div class="choices" id="guessChoices" role="group" aria-label="Qui suis-je ?">
             <button class="choice" type="button" data-good="0">🦁 Le lion</button>
             <button class="choice" type="button" data-good="1">🐆 Le guépard</button>
             <button class="choice" type="button" data-good="0">🦒 La girafe</button>
           </div>
           <div class="feedback" id="guessFeedback" role="status" aria-live="polite"></div>
+          <div style="margin-top:14px;display:none" id="guessRestartWrap"><button class="btn btn-ghost" id="guessRestart" type="button" style="width:100%">🔄 Rejouer la devinette</button></div>
         </div>
         <div class="play" aria-labelledby="quizTitle">
-          <h3 id="quizTitle">🌙 Le quiz de la Lune</h3>
-          <p class="sub">3 questions, comme après chaque vidéo. Une bonne réponse, un « Bravo ! » immédiat — et des étoiles à gagner !</p>
+          <h3 id="quizTitle">🌙 Le défi de la Lune</h3>
+          <p class="sub"><strong>3 questions.</strong> Une bonne réponse = une étoile ⭐ sur ton baobab. On ne perd jamais une étoile gagnée.</p>
+          <div class="play-head">
+            <button class="btn btn-listen" type="button" id="listenQuiz">🔊 Écouter la question</button>
+          </div>
           <div class="stars" id="quizStars" aria-hidden="true">☆ ☆ ☆</div>
           <p class="q-progress" id="quizProgress">Question 1 sur 3</p>
           <p class="q-text" id="quizQuestion">La Lune change-t-elle vraiment de forme ?</p>
           <div class="choices" id="quizChoices"></div>
           <div class="feedback" id="quizFeedback" role="status" aria-live="polite"></div>
-          <div style="margin-top:14px;display:none" id="quizNextWrap"><button class="btn btn-primary" id="quizNext" type="button">Question suivante →</button></div>
-          <div style="margin-top:14px;display:none" id="quizRestartWrap"><button class="btn btn-ghost" id="quizRestart" type="button">🔄 Rejouer le quiz</button></div>
+          <div style="margin-top:14px;display:none" id="quizNextWrap"><button class="btn btn-primary" id="quizNext" type="button" style="width:100%">Question suivante →</button></div>
+          <div style="margin-top:14px;display:none" id="quizRestartWrap"><button class="btn btn-ghost" id="quizRestart" type="button" style="width:100%">🔄 Rejouer le défi</button></div>
         </div>
+      </div>
+      <p style="text-align:center;margin-top:20px;font-weight:800;color:var(--ink2)">🌳 <a href="#baobab">Voir mon baobab et mes badges ↑</a></p>
+    </div>
+  </section>
+
+  <!-- PORTE DES PARENTS — fermée par défaut. Le Kit, les livres, les prix et la FAQ
+       ne sont pas dans le parcours enfant : ils n'apparaissent qu'après l'ouverture par un adulte. -->
+  <section id="parents" style="padding-top:0">
+    <div class="wrap">
+      <div class="parents-gate" id="parentsGate">
+        <div class="lock" aria-hidden="true">🔒</div>
+        <h2>Espace parents — porte fermée</h2>
+        <p>Derrière cette porte, on parle uniquement aux grands : le Kit Explorateur et son prix, les livres de Ti Khano, la sécurité et les questions fréquentes des parents. Rien de tout cela n'apparaît dans le monde des enfants.</p>
+        <div class="gate-kid-note">🧒 Tu es un enfant ? Cette porte est pour les grands — tes jeux sont juste au-dessus, <a href="#jouer">retourne jouer !</a></div>
+        <form class="gate-challenge" id="gateForm" novalidate>
+          <label for="gateAnswer" id="gateQuestion">Question pour les grands : combien font 7 × 8 ?</label>
+          <p class="gate-hint">Réponds à cette multiplication pour ouvrir la porte. C'est un filtre anti-enfants, pas un mot de passe : il sépare les deux mondes, il ne protège pas de données.</p>
+          <div class="gate-row">
+            <input id="gateAnswer" name="gateAnswer" type="text" inputmode="numeric" autocomplete="off" placeholder="Ta réponse" aria-describedby="gateFeedback" />
+            <button class="btn btn-primary" type="submit" style="min-height:60px">🔓 Ouvrir</button>
+          </div>
+          <p class="gate-feedback" id="gateFeedback" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </div>
   </section>
 
-  <section id="kit" style="padding-top:0">
+  <div class="wrap"><div class="parents-zone" id="parentsZone" hidden aria-hidden="true">
+    <div class="parents-zone-bar">
+      <strong>🔓 Espace parents — ouvert par un adulte</strong>
+      <div class="text-size-row" aria-label="Taille du texte pour les parents">
+        <span style="font-weight:800;color:var(--ink2);font-size:14px">Texte :</span>
+        <button type="button" id="fontMinus">A− Plus petit</button>
+        <button type="button" id="fontPlus">A+ Plus gros</button>
+      </div>
+      <button type="button" class="btn-lock" id="gateLock">🔒 Refermer la porte</button>
+    </div>
+  <!-- KIT + LIVRES (monde parents) -->
+  <section id="kit" style="padding-top:36px">
     <div class="wrap">
       <div class="section-head">
         <h2>Le Kit Explorateur &amp; <span class="hl-green">les livres</span> 📚</h2>
-        <p>Pour les parents : la publicité YouTube rapporte très peu sur les contenus enfants. Ce qui fait vivre la chaîne, ce sont le Kit à imprimer et les histoires de Ti Khano en livres.</p>
+        <p>La publicité YouTube rapporte très peu sur les contenus enfants. Ce qui fait vivre la chaîne, ce sont le Kit à imprimer et les histoires de Ti Khano en livres — présentés ici, dans l'espace parents, jamais dans le parcours enfant.</p>
       </div>
       <article class="kit">
         <img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/expressions.jpg" alt="Gros plan de Ti Khano qui réfléchit, la main sur le menton et sa marque bleue qui brille — un des visages de Ti Khano à retrouver dans le Kit Explorateur." />
         <div class="body">
           <span class="soon">⏳ En préparation — bientôt en vente</span>
           <h3 class="fred" style="font-size:28px">Kit Explorateur Ti Khano 🎒</h3>
-          <p class="price">9 € <small>• PDF à imprimer, livraison automatique</small></p>
+          <p class="price">9 € <small>• une fois, pas d'abonnement • PDF à imprimer, livraison automatique</small></p>
           <ul>
             <li>Coloriages de Ti Khano, de l'écureuil, de Naya et de Koffi</li>
             <li>Fiches animaux du village de Kaloa</li>
@@ -461,7 +676,7 @@
         </div>
       </article>
       <div style="height:28px"></div>
-      <h3 class="fred" style="font-size:25px;margin-bottom:16px;text-align:center">📚 La saga Ti Khano — 5 livres</h3>
+      <h3 class="fred" style="font-size:25px;margin-bottom:16px;text-align:center">📚 La saga Ti Khano — 5 livres, en grille fixe</h3>
       <div class="books">
         <div class="book first"><div class="n">1</div><div><h3>Le secret du pendentif</h3><p>D'où vient la marque bleue à 3 branches ? Ti Khano part sur les traces du pendentif doré de Naya.</p></div><span class="st">En préparation</span></div>
         <div class="book"><div class="n">2</div><div><h3>La forêt aux arbres lumineux</h3><p>Une nuit, les arbres de la forêt se mettent à briller…</p></div><span class="st later">À venir</span></div>
@@ -469,23 +684,57 @@
         <div class="book"><div class="n">4</div><div><h3>La pierre des trois gardiens</h3><p>Courage, sagesse, bonté : les 3 branches prennent tout leur sens.</p></div><span class="st later">À venir</span></div>
         <div class="book"><div class="n">5</div><div><h3>Le royaume des étoiles</h3><p>La grande aventure finale, là où les questions rencontrent le ciel.</p></div><span class="st later">À venir</span></div>
       </div>
-      <p style="color:var(--ink2);font-size:15px;margin-top:16px;text-align:center;font-weight:600">Les livres seront proposés en impression à la demande (Amazon KDP) et en PDF — sans stock, sans envoi à gérer.</p>
+      <p style="color:var(--ink2);font-size:15px;margin-top:16px;text-align:center;font-weight:700">Les livres seront proposés en impression à la demande (Amazon KDP) et en PDF — sans stock, sans envoi à gérer. 9 €, une fois pour le Kit. Pas d'abonnement. Pas de compte.</p>
     </div>
   </section>
 
-  <section id="parents" style="padding-top:0">
+  <!-- CE QUI MARCHE DANS LE MONDE — parents -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Ce qui marche <span class="hl-sky">dans le monde</span> — et ce qu'on en garde</h2>
+        <p>Recherche du 9 décembre 2026 : sites vérifiés en direct (PBS Kids, Lumni CE2, National Geographic Kids) et sources indexées pour les autres. CBeebies n'a pas pu être ouvert en direct — ses constats reposent sur des sources indexées, signalés comme tels.</p>
+      </div>
+      <div class="world-grid">
+        <article class="world-card">
+          <h3>🇺🇸 PBS Kids — 2 choix géants</h3>
+          <p>À l'arrivée : <strong>deux énormes boutons ronds, GAMES et VIDEOS</strong>, et une navigation par personnage, pas par matière. Le lien « Grown-Ups » est séparé, en bas. <strong>Gardé ici :</strong> 3 piliers maximum, personnages en avant, espace parents à l'écart.</p>
+          <p class="src">Source : pbskids.org, vérifié en direct le 9 déc. 2026.</p>
+        </article>
+        <article class="world-card">
+          <h3>🇫🇷 Lumni CE2 — la question en moins d'1 minute</h3>
+          <p>« Les questions maxi pas bêtes ! » durent <strong>47 s à 1 min</strong> (« D'où vient le caca des oreilles ? »). <strong>Gardé ici :</strong> le format 50 secondes et les quiz comptés. <strong>Non copié :</strong> le mur de consentement plein écran à l'arrivée, la page interminable (~14 carrousels) et les Lumniz qui exigent un compte.</p>
+          <p class="src">Source : lumni.fr/primaire/ce2, vérifié en direct le 9 déc. 2026.</p>
+        </article>
+        <article class="world-card">
+          <h3>🌍 National Geographic Kids — le quiz comme jeu</h3>
+          <p>Les quiz sont nommés comme des défis (« Quiz Whiz: The Moon »), pas comme des contrôles. <strong>Gardé ici :</strong> « Le défi de la Lune ». <strong>Non copié :</strong> son hero vidéo sur fond noir, vérifié en direct — ici, fond 100 % clair.</p>
+          <p class="src">Source : kids.nationalgeographic.com, vérifié en direct le 9 déc. 2026.</p>
+        </article>
+        <article class="world-card">
+          <h3>🐻 Khan Academy Kids + les règles pour 7 ans</h3>
+          <p>Des personnages-guides animaux félicitent l'enfant, avec des <strong>récompenses douces et collectionnables</strong> (stickers, badges). Les guides de conception (NN/g, 125 enfants testés ; Smashing Magazine, 2024) fixent : <strong>cibles tactiles ≥ 75 × 75 px, texte ≥ 18-19 px, 3 choix maximum</strong>. <strong>Gardé ici :</strong> l'écureuil qui félicite, des badges de compétence (jamais de points pour le temps passé, jamais de série qui retombe à zéro), de gros boutons et « Presque ! Essaie encore » au lieu de « Faux ! ».</p>
+          <p class="src">Sources : NN/g, « Children's UX », 13 janv. 2019 ; Smashing Magazine, fév. 2024 ; fiche Khan Academy Kids (index, 9 déc. 2026).</p>
+        </article>
+      </div>
+      <p style="color:var(--ink2);font-size:14.5px;margin-top:16px;text-align:center;font-weight:600">Question ouverte, dite plainement : le site lui-même n'a pas pu être mesuré par la recherche (aucune URL fournie à l'équipe de recherche) — un test avec 2-3 enfants de CP-CE2 et une mesure de vitesse réelle restent à faire avant de figer la maquette.</p>
+    </div>
+  </section>
+
+  <!-- FAQ PARENTS -->
+  <section style="padding-top:0;padding-bottom:36px">
     <div class="wrap">
       <div class="section-head">
         <h2>Parents : <span class="hl-sky">ce qu'il faut savoir</span></h2>
-        <p>Ce site est lu par les parents et utilisé par les enfants. Voici, sans détour, les réponses aux questions que vous posez avant de montrer une chaîne à votre enfant.</p>
+        <p>Sans détour : pourquoi c'est sûr, pour quel âge, et comment ça se finance.</p>
       </div>
       <div class="faq">
-        <details><summary>C'est vraiment gratuit ?</summary><p>Oui. Les vidéos et les jeux de cette page sont gratuits, sans publicité et sans compte. Seuls le Kit Explorateur (9 €) et les livres Ti Khano sont payants — c'est eux, et non la publicité, qui financent la chaîne.</p></details>
-        <details><summary>Pour quel âge, exactement ?</summary><p>6-8 ans, niveau CP-CE2. Une seule notion par vidéo, des phrases courtes, de gros sous-titres mot à mot : l'enfant qui apprend à lire peut suivre en regardant les mots en même temps qu'il les entend.</p></details>
+        <details><summary>C'est vraiment gratuit ?</summary><p>Oui. Les vidéos et les jeux de cette page sont gratuits, sans publicité et sans compte. Seuls le Kit Explorateur (9 €, une fois, pas d'abonnement) et les livres Ti Khano sont payants — c'est eux, et non la publicité, qui financent la chaîne.</p></details>
+        <details><summary>Pour quel âge, exactement ?</summary><p>6-8 ans, niveau CP-CE2. Une seule notion par vidéo, des phrases courtes, de gros sous-titres mot à mot, et un bouton « Écouter 🔊 » sur les consignes : un enfant de CP qui ne déchiffre pas encore couramment peut jouer seul, guidé par la voix de son appareil.</p></details>
         <details><summary>Pourquoi n'y a-t-il pas de commentaires sous les vidéos ?</summary><p>Parce que YouTube les désactive sur tout contenu « conçu pour les enfants » — comme la cloche de notification, les écrans de fin et la publicité personnalisée. C'est une protection légale (règles COPPA). C'est pour cela que le quiz et la devinette vivent ici, sur le site, plutôt que sous la vidéo.</p></details>
+        <details><summary>Que deviennent les étoiles de mon enfant ?</summary><p>Elles vivent uniquement dans la mémoire de cette page, pendant la visite : aucun compte, aucun nom, aucun e-mail, aucune donnée envoyée à un serveur. Fermer la page les efface. C'est volontaire : les guides de conformité recommandent d'éviter les comptes pour les enfants (COPPA aux États-Unis, RGPD en Europe — âge du consentement de 15 ans en France, selon les guides cités ; à faire valider par un juriste avant mise en production commerciale).</p></details>
+        <details><summary>Sans algorithme, sans scroll infini — ça veut dire quoi ?</summary><p>Ici, c'est vous et votre enfant qui choisissez : 3 piliers, 3 vidéos datées, puis un choix explicite (revoir, deviner, autre question). Pas de lecture automatique de la vidéo suivante, pas de fil infini. C'est la promesse que met aussi en avant BayaM (Bayard Jeunesse, profils 7-12 ans, sans pub ni algorithme — abonnement 6,99 €/mois selon sa fiche App Store, là où Ti Khano reste gratuit hors Kit et livres).</p></details>
         <details><summary>D'où viennent les réponses données dans les vidéos ?</summary><p>Chaque question est vérifiée avant l'écriture du script, et la réponse tient en 3 étapes maximum, montrées en images — pas seulement dites. Si une expérience est proposée, elle se fait avec un adulte.</p></details>
-        <details><summary>Mon enfant peut-il naviguer seul ici ?</summary><p>La page ne contient ni publicité, ni lien de sortie piège, ni formulaire, ni collecte de données d'enfant. Le parcours pensé reste : regarder ensemble, jouer, puis continuer hors écran avec le coloriage.</p></details>
-        <details><summary>On peut proposer une question ?</summary><p>Les prochaines séries suivent les 3 piliers — animaux, science, devinettes — avec une question d'enfant par vidéo. Gardez la question de votre enfant pour la devinette du mercredi : c'est exactement comme ça que Ti Khano choisit les siennes.</p></details>
       </div>
       <div style="height:32px"></div>
       <div class="final">
@@ -495,21 +744,233 @@
       </div>
     </div>
   </section>
+  </div></div>
 
 </main>
 
 <footer>
-  <div class="wrap">🌍 Curieux en Images — présenté par Ti Khano • Pour les 6-8 ans (CP-CE2) • Gratuit, sans pub, sans compte<br/>3 vidéos par semaine : lundi, mercredi, vendredi.</div>
+  <div class="wrap">🌍 Curieux en Images — présenté par Ti Khano • Pour les 6-8 ans (CP-CE2) • Gratuit, sans pub, sans compte<br/>3 vidéos par semaine : lundi, mercredi, vendredi. • <a href="#parents">Espace parents</a></div>
 </footer>
+
+<!-- Avatar Ti Khano : il suit le visiteur sur toute la page -->
+<div class="tk-companion" id="tkCompanion">
+  <div class="tk-bubble" id="tkBubble" role="status" aria-live="polite">
+    <p id="tkBubbleText">👋 Salut ! Moi, c'est Ti Khano. Touche-moi quand tu veux un coup de pouce !</p>
+    <div class="tk-bubble-actions">
+      <button type="button" class="tk-speak-btn" id="tkSpeak">🔊 Écouter</button>
+      <button type="button" id="tkCloseBubble">Plus tard</button>
+    </div>
+  </div>
+  <div class="tk-row">
+    <button type="button" class="tk-hide" id="tkHide" aria-label="Réduire Ti Khano pour lire tranquillement">⌄</button>
+    <button type="button" class="tk-avatar" id="tkAvatar" aria-label="Ti Khano — touche-moi, je te parle et je t'encourage">
+      <span class="tk-sparkles" aria-hidden="true">⭐ 🎉 ⭐</span>
+      <img src="assets/expressions.jpg" width="400" height="400" decoding="async" alt="" />
+      <span class="tk-dot" id="tkDot" aria-hidden="true">!</span>
+      <span class="tk-name">Ti Khano</span>
+    </button>
+  </div>
+  <button type="button" class="tk-reopen" id="tkReopen">🧒 Ti Khano est là !</button>
+</div>
 
 <script>
 (function(){
+  // ---- Voix : lecture à voix haute par l'appareil (aucun son en autoplay, uniquement au tap) ----
+  function parler(texte){
+    try{
+      if(!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      var u=new SpeechSynthesisUtterance(texte);
+      u.lang="fr-FR"; u.rate=0.95; u.pitch=1.05;
+      window.speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  document.querySelectorAll("[data-speak]").forEach(function(b){
+    b.addEventListener("click",function(){ parler(b.getAttribute("data-speak")); });
+  });
+
+  // ---- Progression douce de la visite (mémoire de la page uniquement, jamais perdue en cours de jeu) ----
+  var progress={devinette:false, quiz:false, bonnes:0};
+  var bravos=["Bravo ! 🎉","Tu as l'œil du guépard ! 👀","Naya serait fière de toi ! 📖","L'écureuil fait un salto ! 🐿️","Koffi dit : bien vu, explorateur ! 🔧"];
+  function bravo(){ return bravos[Math.floor(Math.random()*bravos.length)]; }
+  function majBaobab(){
+    var feuilles=document.getElementById("baobabLeaves");
+    var count=document.getElementById("baobabCount");
+    var total=(progress.devinette?1:0)+progress.bonnes;
+    var visuel="";
+    for(var i=0;i<5;i++){ visuel+=(i<Math.min(5,total)?"🍃":"·")+(i<4?" ":""); }
+    feuilles.textContent=visuel;
+    count.textContent=total+" question"+(total>1?"s devinées":" devinée");
+    if(progress.devinette) document.getElementById("badgeDevinette").classList.add("unlocked");
+    if(progress.quiz) document.getElementById("badgeLune").classList.add("unlocked");
+    if(progress.devinette && progress.quiz) document.getElementById("badgeSuper").classList.add("unlocked");
+  }
+
+  // ---- Avatar Ti Khano : il suit le visiteur, réagit au doigt, ne parle jamais tout seul ----
+  var tkCompanion=document.getElementById("tkCompanion"),
+      tkAvatar=document.getElementById("tkAvatar"),
+      tkBubble=document.getElementById("tkBubble"),
+      tkText=document.getElementById("tkBubbleText"),
+      tkDot=document.getElementById("tkDot"),
+      tkLastText="Salut ! Moi, c'est Ti Khano. Touche un pilier, une image, ou joue avec moi !",
+      tkBubbleTimer=null, tkInteracted=false;
+  var tkReduced=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function tkAnimate(cls){
+    if(tkReduced||!tkAvatar) return;
+    tkAvatar.classList.remove("is-jumping","is-celebrating","is-waving");
+    void tkAvatar.offsetWidth;
+    tkAvatar.classList.add(cls);
+    setTimeout(function(){ tkAvatar.classList.remove(cls); },1000);
+  }
+  function tkSay(texte,mood,force){
+    tkLastText=texte;
+    if(!tkBubble) return;
+    var sectionJeu=document.getElementById("jouer");
+    var dansJeu=sectionJeu && sectionJeu.getBoundingClientRect().top<window.innerHeight && sectionJeu.getBoundingClientRect().bottom>0;
+    if(force || dansJeu){
+      tkText.textContent=texte; tkBubble.classList.add("show"); tkDot.classList.remove("show");
+      clearTimeout(tkBubbleTimer);
+      tkBubbleTimer=setTimeout(function(){ tkBubble.classList.remove("show"); },7000);
+    }else{
+      tkText.textContent=texte; tkDot.classList.add("show");
+    }
+    if(mood) tkAnimate(mood);
+  }
+  if(tkAvatar){
+    setTimeout(function(){ if(!tkInteracted){ tkText.textContent=tkLastText; tkDot.classList.add("show"); tkAnimate("is-waving"); } },2500);
+    tkAvatar.addEventListener("click",function(){
+      tkInteracted=true;
+      var phrases=[
+        "👋 Salut ! Moi, c'est Ti Khano, 7 ans. On explore ensemble ?",
+        "🤔 Tu te poses quelle question aujourd'hui ? Moi, plein !",
+        "⭐ Regarde mon baobab, plus bas : tes étoiles y poussent quand tu joues !",
+        "🐿️ L'écureuil dit qu'il a déjà trouvé la devinette… Tu relèves le défi ?",
+        "💪 Courage, sagesse, bonté : c'est ma marque bleue à 3 branches !"
+      ];
+      var p=phrases[Math.floor(Math.random()*phrases.length)];
+      tkSay(p,"is-jumping",true);
+      parler(p.replace(/[👋🤔⭐🐿️💪]/g,"").trim());
+    });
+    document.getElementById("tkSpeak").addEventListener("click",function(){
+      parler(tkText.textContent.replace(/[👋🤔⭐🐿️💪🎉👀🌙🦁🔬❓🌳📖🔧]/g,"").trim());
+      tkAnimate("is-waving");
+    });
+    document.getElementById("tkCloseBubble").addEventListener("click",function(){
+      tkBubble.classList.remove("show"); tkDot.classList.remove("show");
+    });
+    document.getElementById("tkHide").addEventListener("click",function(){
+      tkCompanion.classList.add("mini"); tkBubble.classList.remove("show");
+      if(window.speechSynthesis) window.speechSynthesis.cancel();
+    });
+    document.getElementById("tkReopen").addEventListener("click",function(){
+      tkCompanion.classList.remove("mini"); tkInteracted=true;
+      tkSay("👋 Me revoilà ! On continue l'exploration ?","is-jumping",true);
+    });
+  }
+  // Ti Khano commente la section que le visiteur regarde (texte seulement, aucun son)
+  var tkSectionMsgs={
+    "baobab":"🌳 Là, c'est mon baobab : tes étoiles y poussent quand tu joues. On ne perd jamais une étoile gagnée !",
+    "piliers":"🧭 Choisis un pilier : Animaux, Science ou Devinettes. Touche une grosse carte !",
+    "personnage":"👋 C'est moi, Ti Khano ! 2 perles dorées, tunique rouge, sacoche verte — tu me reconnais ?",
+    "videos":"🎬 Une vidéo = 50 secondes. La question arrive en 3 secondes, promis !",
+    "jouer":"🎮 À toi de jouer ! 3 indices, un par un… et jamais de « Faux ! », seulement « Presque ! »",
+    "parents":"🔒 Ici, c'est la porte des parents — elle est fermée pour les enfants. Toi, retourne jouer : les jeux sont juste au-dessus !"
+  };
+  if("IntersectionObserver" in window){
+    var tkSectionObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting && tkSectionMsgs[e.target.id]){ tkSay(tkSectionMsgs[e.target.id],"is-waving",false); }
+      });
+    },{rootMargin:"-38% 0px -45% 0px"});
+    Object.keys(tkSectionMsgs).forEach(function(id){ var el=document.getElementById(id); if(el) tkSectionObs.observe(el); });
+  }
+  // Il saute quand on touche les piliers
+  var tkPilierMsgs={
+    animaux:"🦁 Animaux incroyables ! Avec l'écureuil, on découvre un animal et son secret !",
+    science:"🔬 Science en images ! Koffi va te MONTRER la réponse, avec une boule et une lampe !",
+    devinettes:"❓ Devinettes ! Naya te donne 3 indices, un par un. Tu trouveras avant l'écureuil ?"
+  };
+  document.querySelectorAll(".pq").forEach(function(a){
+    a.addEventListener("click",function(){
+      var cible=(a.getAttribute("href")||"").replace("#","");
+      if(tkPilierMsgs[cible]) tkSay(tkPilierMsgs[cible],"is-jumping",true);
+    });
+  });
+  document.querySelectorAll("#piliers .card").forEach(function(card){
+    card.addEventListener("click",function(){
+      if(tkPilierMsgs[card.id]) tkSay(tkPilierMsgs[card.id],"is-waving",false);
+    });
+  });
+  // Images animées : elles respirent à l'arrivée, remuent au toucher, et Ti Khano réagit
+  var tkImageMsgs=[
+    "🖼️ Belle image ! Touche les autres, elles bougent aussi !",
+    "👀 Tu as vu ? Chaque image raconte un bout de mon village, Kaloa.",
+    "🌳 C'est mon monde : le baobab, Naya, Koffi et l'écureuil !"
+  ];
+  document.querySelectorAll(".card .imgwrap, .comp, .hero-card, .kit").forEach(function(w){ w.classList.add("img-anim"); });
+  if("IntersectionObserver" in window){
+    var tkImgObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("img-inview"); tkImgObs.unobserve(e.target); } });
+    },{threshold:.25});
+    document.querySelectorAll(".img-anim").forEach(function(el){ tkImgObs.observe(el); });
+  }else{
+    document.querySelectorAll(".img-anim").forEach(function(el){ el.classList.add("img-inview"); });
+  }
+  document.querySelectorAll(".img-anim").forEach(function(w){
+    w.addEventListener("click",function(){
+      w.classList.remove("img-wiggle"); void w.offsetWidth; w.classList.add("img-wiggle");
+      tkSay(tkImageMsgs[Math.floor(Math.random()*tkImageMsgs.length)],"is-jumping",false);
+    });
+  });
+  // Il félicite (ou encourage) dans le quiz et la devinette, en regardant les feedbacks
+  function tkWatchFeedback(id){
+    var el=document.getElementById(id); if(!el||!("MutationObserver" in window)) return;
+    new MutationObserver(function(){
+      if(el.classList.contains("win")){
+        tkSay("🎉 BRAVO ! Ti Khano saute de joie : tu as trouvé ! Une étoile pour ton baobab ⭐","is-celebrating",true);
+      }else if(el.classList.contains("try")){
+        tkSay("👀 Presque ! Ti Khano croit en toi : regarde bien, et essaie encore !","is-waving",true);
+      }
+    }).observe(el,{attributes:true,attributeFilter:["class"]});
+  }
+  tkWatchFeedback("guessFeedback"); tkWatchFeedback("quizFeedback");
+  var nextClueBtn=document.getElementById("nextClue");
+  if(nextClueBtn) nextClueBtn.addEventListener("click",function(){ tkSay("🔍 Nouvel indice ! Réfléchis bien… l'écureuil, lui, cherche aussi !","is-waving",false); });
+
+  // ---- Hero : Ti Khano parle au tap ----
+  var heroTap=document.getElementById("heroTap");
+  var bubble=document.getElementById("speechBubble");
+  heroTap.addEventListener("click",function(){
+    bubble.classList.add("show");
+    heroTap.classList.remove("bounce"); void heroTap.offsetWidth; heroTap.classList.add("bounce");
+    parler("Salut ! Moi, c'est Ti Khano. Tu veux deviner avec moi ?");
+  });
+  var exploreTexts={
+    naya:"📖 Naya : « Écoute bien… je te pose une devinette. Trois indices, un par un ! » — Va voir la devinette du mercredi, plus bas.",
+    koffi:"🔧 Koffi : « On ne dit pas seulement la réponse, on la montre ! Une boule, une lampe… et tu comprends la Lune. » — Va voir la vidéo de la Lune.",
+    ecureuil:"🐿️ L'écureuil a déjà trouvé l'indice 2 de la devinette… Il te félicitera en faisant un salto quand tu trouveras !"
+  };
+  var exploreSpeak={
+    naya:"Naya te pose une devinette. Trois indices, un par un !",
+    koffi:"Koffi montre la réponse avec une boule et une lampe.",
+    ecureuil:"L'écureuil a déjà trouvé. À toi de deviner !"
+  };
+  var exBubble=document.getElementById("exploreBubble");
+  document.querySelectorAll("[data-explore]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var k=b.getAttribute("data-explore");
+      exBubble.textContent=exploreTexts[k]; exBubble.classList.add("show");
+      parler(exploreSpeak[k]);
+    });
+  });
+
+  // ---- Timeline 5 temps ----
   var steps=[
-    {time:"0-3 s",title:"Le hook : la question, tout de suite",desc:"Pas de générique, pas de « salut tout le monde ». La question est dite à voix haute et écrite en gros à l'écran, avec l'image de la réponse. C'est là que l'enfant décide de rester.",quote:"« La Lune change de forme… mais elle ne change jamais vraiment ! »"},
+    {time:"0-3 s",title:"La question, tout de suite",desc:"Pas de générique, pas de « salut tout le monde ». La question est dite à voix haute et écrite en gros à l'écran. C'est là que l'enfant décide de rester.",quote:"« La Lune change de forme… mais elle ne change jamais vraiment ! »"},
     {time:"3-6 s",title:"La promesse : ce qu'il saura à la fin",desc:"Ti Khano annonce, en une phrase, ce que l'enfant aura compris dans 40 secondes. Pas de surprise, pas de piège : une promesse tenue.",quote:"« En 40 secondes, tu sauras pourquoi on la voit grandir et rétrécir. »"},
-    {time:"6-35 s",title:"Une seule leçon, en 3 étapes",desc:"Une idée par vidéo, jamais cinq. Chaque étape a son image, le visuel change doucement toutes les 3 secondes environ — zoom lent, mot-clé qui apparaît, jamais de flash ni de cri.",quote:"« 1) La Lune est une boule. 2) Le Soleil l'éclaire d'un côté. 3) On ne voit que la partie éclairée. »"},
-    {time:"35-45 s",title:"La preuve : montrer, pas seulement dire",desc:"Avec Koffi, la réponse se démontre : une boule et une lampe torche rejouent la Lune et le Soleil. L'enfant peut refaire l'expérience à la maison, avec un adulte.",quote:"« Regarde : je tourne la lampe… tu vois ? La partie éclairée change ! »"},
-    {time:"45-50 s",title:"La chute + la boucle : retour au début",desc:"La réponse tient en une phrase, et la dernière image est la première : la vidéo repart toute seule, et l'enfant revoit ce qu'il aime. Puis Ti Khano annonce la question de mercredi.",quote:"« Alors, la Lune ne change pas… c'est notre point de vue qui change ! »"}
+    {time:"6-35 s",title:"Une seule leçon, en 3 étapes",desc:"Une idée par vidéo, jamais cinq. Chaque étape a son image, le visuel change doucement — jamais de flash ni de cri.",quote:"« 1) La Lune est une boule. 2) Le Soleil l'éclaire d'un côté. 3) On ne voit que la partie éclairée. »"},
+    {time:"35-45 s",title:"La preuve : montrer, pas seulement dire",desc:"Avec Koffi, la réponse se démontre : une boule et une lampe torche rejouent la Lune et le Soleil. À refaire à la maison, avec un adulte.",quote:"« Regarde : je tourne la lampe… tu vois ? La partie éclairée change ! »"},
+    {time:"45-50 s",title:"À toi de choisir",desc:"Pas de vidéo suivante automatique. L'enfant choisit : revoir, deviner avec le quiz, ou une autre question. Puis Ti Khano annonce la question de mercredi.",quote:"« Alors, la Lune ne change pas… c'est notre point de vue qui change ! »"}
   ];
   var btns=document.querySelectorAll(".t-btn");
   var tTime=document.getElementById("tTime"),tTitle=document.getElementById("tTitle"),tDesc=document.getElementById("tDesc"),tQuote=document.getElementById("tQuote");
@@ -521,6 +982,8 @@
       tTime.textContent=s.time; tTitle.textContent=s.title; tDesc.textContent=s.desc; tQuote.textContent=s.quote;
     });
   });
+
+  // ---- Devinette guépard : 1 indice à la fois ----
   var clueTexts=[
     "J'ai un pelage doré couvert de taches noires.",
     "Je suis l'animal terrestre le plus rapide : je cours plus vite qu'une voiture en ville !",
@@ -530,38 +993,73 @@
   var shown=1, guessDone=false;
   var nextBtn=document.getElementById("nextClue");
   var gFeed=document.getElementById("guessFeedback");
+  var guessRestartWrap=document.getElementById("guessRestartWrap");
   nextBtn.addEventListener("click",function(){
     if(shown>=3){return}
     var el=clueEls[shown];
     el.classList.remove("locked");
     el.innerHTML="<strong>Indice "+(shown+1)+" —</strong> "+clueTexts[shown];
+    parler("Indice "+(shown+1)+". "+clueTexts[shown]);
     shown++;
     if(shown>=3){nextBtn.textContent="Tous les indices sont là ! À toi de deviner 👇"; nextBtn.disabled=true; nextBtn.style.opacity=".65";}
-    else{nextBtn.textContent="Révéler l'indice suivant ("+(shown+1)+" sur 3)";}
+    else{nextBtn.textContent="👀 Révéler l'indice suivant ("+(shown+1)+" sur 3)";}
   });
-  document.querySelectorAll("#guessChoices .choice").forEach(function(c){
-    c.addEventListener("click",function(){
-      if(guessDone){return}
-      if(c.getAttribute("data-good")==="1"){
-        guessDone=true; c.classList.add("good");
-        document.querySelectorAll("#guessChoices .choice").forEach(function(x){x.disabled=true});
-        gFeed.className="feedback show win"; gFeed.textContent="🎉 Bravo ! C'est le guépard. L'écureuil avait trouvé dès l'indice 2 — toi aussi, peut-être ?";
-      }else{
-        c.classList.add("bad"); c.disabled=true;
-        gFeed.className="feedback show try"; gFeed.textContent="Pas tout à fait — regarde bien les indices, et réessaie. Ti Khano croit en toi !";
-      }
+  document.getElementById("listenClues").addEventListener("click",function(){
+    var txt="Devinette. ";
+    for(var i=0;i<shown;i++){ txt+="Indice "+(i+1)+". "+clueTexts[i]+" "; }
+    txt+="Qui suis-je ? Le lion, le guépard, ou la girafe ?";
+    parler(txt);
+  });
+  function bindGuess(){
+    document.querySelectorAll("#guessChoices .choice").forEach(function(c){
+      c.addEventListener("click",function(){
+        if(guessDone){return}
+        if(c.getAttribute("data-good")==="1"){
+          guessDone=true; c.classList.add("good");
+          document.querySelectorAll("#guessChoices .choice").forEach(function(x){x.disabled=true});
+          if(!progress.devinette){ progress.devinette=true; progress.bonnes++; }
+          majBaobab();
+          gFeed.className="feedback show win";
+          gFeed.innerHTML="<span class='squirrel'>🐿️</span> "+bravo()+" C'est le guépard ! Une feuille pousse sur ton baobab 🌳";
+          parler("Bravo ! C'est le guépard !");
+          guessRestartWrap.style.display="block";
+        }else{
+          c.classList.add("bad"); c.disabled=true;
+          gFeed.className="feedback show try";
+          gFeed.textContent="Presque ! Essaie encore 👀 — regarde bien les indices. Ti Khano croit en toi !";
+          parler("Presque ! Essaie encore.");
+        }
+      });
     });
+  }
+  bindGuess();
+  document.getElementById("guessRestart").addEventListener("click",function(){
+    guessDone=false; shown=1;
+    clueEls.forEach(function(el,i){
+      if(i===0){ el.innerHTML="<strong>Indice 1 —</strong> "+clueTexts[0]; }
+      else{ el.className="clue locked"; el.textContent="Indice "+(i+1)+" — à révéler…"; }
+    });
+    nextBtn.disabled=false; nextBtn.style.opacity="1"; nextBtn.textContent="👀 Révéler l'indice suivant";
+    document.querySelectorAll("#guessChoices .choice").forEach(function(x){x.disabled=false; x.classList.remove("good","bad")});
+    gFeed.className="feedback"; gFeed.textContent=""; guessRestartWrap.style.display="none";
   });
+
+  // ---- Quiz Lune : 3 questions, étoiles jamais retirées ----
   var quiz=[
-    {q:"La Lune change-t-elle vraiment de forme ?",choices:["Oui, elle grandit et rétrécit pour de vrai","Non, c'est la partie éclairée qu'on voit qui change","Oui, seulement les soirs de pleine Lune"],good:1,why:"Bravo ! La Lune reste une boule : le Soleil l'éclaire d'un côté, et on ne voit que la partie éclairée."},
-    {q:"Qui éclaire la Lune ?",choices:["Les étoiles","La lampe de Kaloa","Le Soleil"],good:2,why:"Bravo ! C'est le Soleil qui éclaire la Lune — comme la lampe torche de Koffi sur sa boule."},
-    {q:"Quand la partie éclairée qu'on voit est toute ronde, c'est…",choices:["La pleine Lune","La nouvelle Lune","L'éclipse"],good:0,why:"Bravo ! Quand on voit toute la face éclairée, c'est la pleine Lune."}
+    {q:"La Lune change-t-elle vraiment de forme ?",choices:["Oui, elle grandit et rétrécit pour de vrai","Non, c'est la partie éclairée qu'on voit qui change","Oui, seulement les soirs de pleine Lune"],good:1,why:"La Lune reste une boule : le Soleil l'éclaire d'un côté, et on ne voit que la partie éclairée."},
+    {q:"Qui éclaire la Lune ?",choices:["⭐ Les étoiles","🕯️ La lampe de Kaloa","☀️ Le Soleil"],good:2,why:"C'est le Soleil qui éclaire la Lune — comme la lampe torche de Koffi sur sa boule."},
+    {q:"Quand la partie éclairée qu'on voit est toute ronde, c'est…",choices:["🌕 La pleine Lune","🌑 La nouvelle Lune","🌗 L'éclipse"],good:0,why:"Quand on voit toute la face éclairée, c'est la pleine Lune."}
   ];
   var qi=0,score=0,answered=false;
   var qQ=document.getElementById("quizQuestion"),qC=document.getElementById("quizChoices"),qF=document.getElementById("quizFeedback"),
       qP=document.getElementById("quizProgress"),qS=document.getElementById("quizStars"),
       nextWrap=document.getElementById("quizNextWrap"),reWrap=document.getElementById("quizRestartWrap");
   function stars(){var s="";for(var i=0;i<3;i++){s+=(i<score?"★":"☆")+(i<2?" ":"")}qS.textContent=s}
+  document.getElementById("listenQuiz").addEventListener("click",function(){
+    if(qi>=quiz.length) return;
+    var item=quiz[qi];
+    parler(item.q+" "+item.choices.join(". "));
+  });
   function renderQ(){
     answered=false; var item=quiz[qi];
     qP.textContent="Question "+(qi+1)+" sur 3";
@@ -571,13 +1069,23 @@
       var b=document.createElement("button"); b.type="button"; b.className="choice"; b.textContent=txt;
       b.addEventListener("click",function(){
         if(answered){return} answered=true;
-        if(idx===item.good){score++; b.classList.add("good"); qF.className="feedback show win"; qF.textContent="🎉 "+item.why;}
-        else{b.classList.add("bad"); qC.children[item.good].classList.add("good"); qF.className="feedback show try"; qF.textContent="Presque ! "+item.why;}
+        if(idx===item.good){
+          score++; progress.bonnes++; b.classList.add("good");
+          qF.className="feedback show win";
+          qF.innerHTML="<span class='squirrel'>🐿️</span> "+bravo()+" "+item.why;
+          parler("Bravo ! "+item.why);
+        }else{
+          b.classList.add("bad"); qC.children[item.good].classList.add("good");
+          qF.className="feedback show try";
+          qF.textContent="Presque ! Essaie de t'en souvenir pour la prochaine fois : "+item.why;
+          parler("Presque ! "+item.why);
+        }
         Array.prototype.forEach.call(qC.children,function(x){x.disabled=true});
-        stars();
+        stars(); majBaobab();
         if(qi<2){nextWrap.style.display="block"} else {
-          qP.textContent="Quiz terminé — "+score+" étoile"+(score>1?"s":"")+" sur 3";
-          qF.textContent=(score===3?"🏆 3 étoiles sur 3 ! Ti Khano est impressionné. ":qF.textContent+" ")+"La suite mercredi, avec la devinette du guépard.";
+          progress.quiz=true; majBaobab();
+          qP.textContent="Défi terminé — "+score+" étoile"+(score>1?"s":"")+" sur 3 ⭐";
+          qF.innerHTML=qF.innerHTML+"<br/>🏆 Badge « Explorateur de la Lune » gagné ! La suite mercredi, avec la devinette du guépard.";
           reWrap.style.display="block";
         }
       });
@@ -587,7 +1095,63 @@
   }
   document.getElementById("quizNext").addEventListener("click",function(){qi++; renderQ()});
   document.getElementById("quizRestart").addEventListener("click",function(){qi=0;score=0;reWrap.style.display="none";renderQ()});
-  renderQ();
+  renderQ(); majBaobab();
+
+  // ---- Porte parents : fermée par défaut, ouverte par un adulte (mémoire de la page uniquement, aucun stockage) ----
+  var gateForm=document.getElementById("gateForm"),
+      gateAnswer=document.getElementById("gateAnswer"),
+      gateQuestion=document.getElementById("gateQuestion"),
+      gateFeedback=document.getElementById("gateFeedback"),
+      parentsGate=document.getElementById("parentsGate"),
+      parentsZone=document.getElementById("parentsZone"),
+      gateExpected=56;
+  function gateNewQuestion(){
+    var a=6+Math.floor(Math.random()*4); /* 6 à 9 */
+    var b=6+Math.floor(Math.random()*3); /* 6 à 8 */
+    gateExpected=a*b;
+    gateQuestion.textContent="Question pour les grands : combien font "+a+" × "+b+" ?";
+    gateAnswer.value="";
+    gateFeedback.className="gate-feedback"; gateFeedback.textContent="";
+  }
+  function gateUnlock(){
+    parentsZone.hidden=false; parentsZone.setAttribute("aria-hidden","false");
+    parentsGate.style.display="none";
+    tkSay("🔓 Un grand a ouvert la porte des parents. Toi, tes jeux t'attendent juste au-dessus !","is-waving",false);
+    parentsZone.scrollIntoView({behavior:tkReduced?"auto":"smooth",block:"start"});
+  }
+  function gateLock(){
+    parentsZone.hidden=true; parentsZone.setAttribute("aria-hidden","true");
+    parentsGate.style.display="";
+    gateNewQuestion();
+    document.getElementById("parents").scrollIntoView({behavior:tkReduced?"auto":"smooth",block:"start"});
+    gateAnswer.focus({preventScroll:true});
+  }
+  if(gateForm){
+    gateNewQuestion();
+    gateForm.addEventListener("submit",function(ev){
+      ev.preventDefault();
+      var val=parseInt((gateAnswer.value||"").replace(/[^0-9-]/g,""),10);
+      if(val===gateExpected){
+        gateFeedback.className="gate-feedback show ok";
+        gateFeedback.textContent="✅ C'est juste — la porte s'ouvre, l'espace parents est juste en dessous.";
+        setTimeout(gateUnlock,450);
+      }else{
+        gateFeedback.className="gate-feedback show err";
+        gateFeedback.textContent="Presque ! Cette multiplication est pour les grands — réessaie, ou demande à un adulte près de toi.";
+        gateAnswer.select();
+      }
+    });
+    document.getElementById("gateLock").addEventListener("click",gateLock);
+    /* Un lien direct vers le Kit ou les livres ramène à la porte tant qu'elle est fermée */
+    if(window.location && (window.location.hash==="#kit")){
+      document.getElementById("parents").scrollIntoView();
+    }
+  }
+
+  // ---- Taille de texte (espace parents, en mémoire de la page) ----
+  var baseSize=18;
+  document.getElementById("fontPlus").addEventListener("click",function(){ baseSize=Math.min(21,baseSize+1); document.body.style.fontSize=baseSize+"px"; });
+  document.getElementById("fontMinus").addEventListener("click",function(){ baseSize=Math.max(16,baseSize-1); document.body.style.fontSize=baseSize+"px"; });
 })();
 </script>
 </body>
