@@ -437,7 +437,7 @@
           <div class="imgwrap"><img loading="lazy" decoding="async" style="object-position:center 25%" src="assets/expressions.jpg" alt="Gros plan de Ti Khano, la main sur le menton, l'air pensif — le visage qu'il fait quand il cherche la réponse à une devinette." /></div>
           <div class="body">
             <div class="who"><span>📖</span> Avec Naya qui questionne</div>
-            <span class="tag guess">Pilier 3 • Le mercredi</span>
+            <span class="tag guess">Pilier 3 • Le vendredi</span>
             <h3>❓ Devinettes visuelles</h3>
             <p>3 indices, un par un. Tu cherches avec Ti Khano — et souvent, tu trouves avant lui !</p>
             <div class="ex"><strong>Exemple</strong>« J'ai des taches, je cours très vite… qui suis-je ? »</div>
@@ -538,7 +538,7 @@
             <span class="duration-badge">⏱️ 50 s</span>
           </div>
           <div class="body">
-            <span class="tag guess">Devinette du mercredi</span>
+            <span class="tag guess">Devinette du vendredi</span>
             <p class="hook">« Devine qui je suis — tu as 3 indices ! »</p>
             <p style="margin-top:6px">Des taches, une course éclair, un rugissement impossible… L'écureuil a déjà trouvé. Et toi ?</p>
             <div class="meta"><span>📅 Ven. 18 déc.</span><span>🎬 Short</span></div>
@@ -596,8 +596,8 @@
       </div>
       <div class="play-wrap">
         <div class="play" aria-labelledby="devTitle">
-          <h3 id="devTitle">🐆 La devinette du mercredi</h3>
-          <p class="sub">Le guépard de la vidéo du 16 décembre. <strong>3 indices, un par un</strong> — comme Ti Khano. L'écureuil, lui, a trouvé dès le 2<sup>e</sup>.</p>
+          <h3 id="devTitle">🐆 La devinette du vendredi</h3>
+          <p class="sub">Le guépard de la vidéo du 18 décembre. <strong>3 indices, un par un</strong> — comme Ti Khano. L'écureuil, lui, a trouvé dès le 2<sup>e</sup>.</p>
           <div class="play-head">
             <button class="btn btn-listen" type="button" id="listenClues">🔊 Écouter l'indice</button>
           </div>
@@ -959,7 +959,7 @@
     parler("Salut ! Moi, c'est Ti Khano. Tu veux deviner avec moi ?");
   });
   var exploreTexts={
-    naya:"📖 Naya : « Écoute bien… je te pose une devinette. Trois indices, un par un ! » — Va voir la devinette du mercredi, plus bas.",
+    naya:"📖 Naya : « Écoute bien… je te pose une devinette. Trois indices, un par un ! » — Va voir la devinette du vendredi, plus bas.",
     koffi:"🔧 Koffi : « On ne dit pas seulement la réponse, on la montre ! Une boule, une lampe… et tu comprends la Lune. » — Va voir la vidéo de la Lune.",
     ecureuil:"🐿️ L'écureuil a déjà trouvé l'indice 2 de la devinette… Il te félicitera en faisant un salto quand tu trouveras !"
   };
@@ -983,7 +983,7 @@
     {time:"3-6 s",title:"La promesse : ce qu'il saura à la fin",desc:"Ti Khano annonce, en une phrase, ce que l'enfant aura compris dans 40 secondes. Pas de surprise, pas de piège : une promesse tenue.",quote:"« En 40 secondes, tu sauras pourquoi on la voit grandir et rétrécir. »"},
     {time:"6-35 s",title:"Une seule leçon, en 3 étapes",desc:"Une idée par vidéo, jamais cinq. Chaque étape a son image, le visuel change doucement — jamais de flash ni de cri.",quote:"« 1) La Lune est une boule. 2) Le Soleil l'éclaire d'un côté. 3) On ne voit que la partie éclairée. »"},
     {time:"35-45 s",title:"La preuve : montrer, pas seulement dire",desc:"Avec Koffi, la réponse se démontre : une boule et une lampe torche rejouent la Lune et le Soleil. À refaire à la maison, avec un adulte.",quote:"« Regarde : je tourne la lampe… tu vois ? La partie éclairée change ! »"},
-    {time:"45-50 s",title:"À toi de choisir",desc:"Pas de vidéo suivante automatique. L'enfant choisit : revoir, deviner avec le quiz, ou une autre question. Puis Ti Khano annonce la question de mercredi.",quote:"« Alors, la Lune ne change pas… c'est notre point de vue qui change ! »"}
+    {time:"45-50 s",title:"À toi de choisir",desc:"Pas de vidéo suivante automatique. L'enfant choisit : revoir, deviner avec le quiz, ou une autre question. Puis Ti Khano annonce la question de vendredi.",quote:"« Alors, la Lune ne change pas… c'est notre point de vue qui change ! »"}
   ];
   var btns=document.querySelectorAll(".t-btn");
   var tTime=document.getElementById("tTime"),tTitle=document.getElementById("tTitle"),tDesc=document.getElementById("tDesc"),tQuote=document.getElementById("tQuote");
@@ -1098,7 +1098,7 @@
         if(qi<2){nextWrap.style.display="block"} else {
           progress.quiz=true; majBaobab();
           qP.textContent="Défi terminé — "+score+" étoile"+(score>1?"s":"")+" sur 3 ⭐";
-          qF.innerHTML=qF.innerHTML+"<br/>🏆 Badge « Explorateur de la Lune » gagné ! La suite mercredi, avec la devinette du guépard.";
+          qF.innerHTML=qF.innerHTML+"<br/>🏆 Badge « Explorateur de la Lune » gagné ! La suite vendredi, avec la devinette du guépard.";
           reWrap.style.display="block";
         }
       });
